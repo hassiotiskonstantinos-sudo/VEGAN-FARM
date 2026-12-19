@@ -40,14 +40,14 @@ export default function NavbarEn() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-gray-700 hover:text-green-700 font-medium text-[15px] xl:text-lg transition-colors"
+                className={`font-medium text-[15px] xl:text-lg transition-colors ${link.href === "/en/actions" ? "text-orange-500 hover:text-orange-600 font-semibold" : "text-gray-700 hover:text-green-700"}`}
               >
                 {link.label}
               </Link>
             ))}
             <Link
               href="/en/donate"
-              className="bg-green-600 hover:bg-green-700 text-white px-5 xl:px-6 py-3 rounded-full text-base font-semibold transition-colors"
+              className="bg-pink-500 hover:bg-pink-600 text-white px-5 xl:px-6 py-3 rounded-full text-base font-semibold transition-colors"
             >
               Donate Now
             </Link>
@@ -86,7 +86,7 @@ export default function NavbarEn() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-gray-700 hover:text-green-700 font-medium text-lg px-2 py-1.5"
+                  className={`font-medium text-lg px-2 py-1.5 ${link.href === "/en/actions" ? "text-orange-500 font-semibold" : "text-gray-700 hover:text-green-700"}`}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
@@ -94,7 +94,7 @@ export default function NavbarEn() {
               ))}
               <Link
                 href="/en/donate"
-                className="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-full text-sm font-semibold text-center mt-2 transition-colors"
+                className="bg-pink-500 hover:bg-pink-600 text-white px-5 py-2 rounded-full text-sm font-semibold text-center mt-2 transition-colors"
                 onClick={() => setIsOpen(false)}
               >
                 Donate Now

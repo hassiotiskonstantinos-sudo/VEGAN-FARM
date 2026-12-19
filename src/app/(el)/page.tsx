@@ -67,7 +67,7 @@ export default function Home() {
           </span>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
             Κάθε Ζώο{" "}
-            <span className="text-green-300">Αξίζει Αγάπη</span>{" "}
+            <span className="text-orange-400">Αξίζει Αγάπη</span>{" "}
             και Φροντίδα
           </h1>
           <p className="text-lg sm:text-xl text-green-100 mb-8 leading-relaxed max-w-2xl mx-auto">
