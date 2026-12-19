@@ -1,15 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Heart, PawPrint, Users, Home as HomeIcon, ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
 import ActionsCarousel from "@/components/ActionsCarousel";
-
-const stats = [
-  { label: "Ζώα Περισυλλέχθηκαν", value: "1.200+", icon: PawPrint },
-  { label: "Επιτυχημένες Υιοθεσίες", value: "850+", icon: Heart },
-  { label: "Εθελοντές", value: "300+", icon: Users },
-  { label: "Οικογένειες Βοηθήθηκαν", value: "120+", icon: HomeIcon },
-];
 
 const campaigns = [
   {
@@ -39,11 +32,7 @@ const campaigns = [
 ];
 
 const whyUs = [
-  "100% των δωρεών πάνε στα ζώα και τα προγράμματα",
-  "Διαφανής οικονομική διαχείριση",
   "Καταχωρημένη ΜΚΟ στην Ελλάδα",
-  "300+ ενεργοί εθελοντές στον Ζωγράφου",
-  "Συνεργασία με κτηνιάτρους της περιοχής",
   "Δράση από το 2019, ΜΚΟ από το 2023",
 ];
 
@@ -97,28 +86,6 @@ export default function Home() {
 
       <ActionsCarousel locale="el" />
 
-      {/* Stats */}
-      <section className="bg-green-50 py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {stats.map((stat) => {
-              const Icon = stat.icon;
-              return (
-                <div key={stat.label} className="text-center bg-white rounded-2xl p-6 shadow-sm border border-green-100">
-                  <div className="flex justify-center mb-3">
-                    <div className="bg-green-100 rounded-full p-3">
-                      <Icon className="h-6 w-6 text-green-600" />
-                    </div>
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-bold text-green-800">{stat.value}</div>
-                  <div className="text-sm text-gray-500 mt-1">{stat.label}</div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* Mission */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -129,7 +96,7 @@ export default function Home() {
                 Αδέσποτα με Αξιοπρέπεια,<br />Κοινότητα με Συνείδηση
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Στον Ζωγράφου, εκατοντάδες αδέσποτα ζώα ζουν στους δρόμους χωρίς φροντίδα.
+                Στον Ζωγράφου, αδέσποτα ζώα ζουν στους δρόμους χωρίς φροντίδα.
                 Εμείς τα περισυλλέγουμε, τα θεραπεύουμε και βρίσκουμε ζεστά σπίτια για αυτά.
                 Παράλληλα, το Vegan Farm μας εκπαιδεύει την κοινότητα στη βιώσιμη αγροτική ζωή
                 χωρίς εκμετάλλευση ζώων.
@@ -240,12 +207,11 @@ export default function Home() {
           <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Κάνε τη Διαφορά Σήμερα</h2>
           <p className="text-green-100 text-lg mb-8 max-w-2xl mx-auto">
-            €10 πληρώνει ένα εμβόλιο. €25 καλύπτει στείρωση. €100 χρηματοδοτεί επείγουσα χειρουργική.
-            Κάθε ποσό μετράει.
+            Κάθε ποσό μετράει. Στήριξε τη φροντίδα, τη διάσωση και τη στέγαση των ζώων μας.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">Εφάπαξ Δωρεά</Link>
-            <Link href="/donate?type=monthly" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">Μηνιαία Στήριξη</Link>
+            <Link href="/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">Κάνε Δωρεά</Link>
+            <Link href="/projects" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">Δες τα Προγράμματα</Link>
           </div>
         </div>
       </section>

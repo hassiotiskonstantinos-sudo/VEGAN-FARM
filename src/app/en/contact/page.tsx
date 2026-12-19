@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import FacebookIcon from "@/components/FacebookIcon";
 import { FACEBOOK_GROUP } from "@/data/site";
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, Send, CheckCircle } from "lucide-react";
 
 const inquiryTypes = [
   { key: "general", label: "General" },
@@ -48,16 +48,14 @@ export default function ContactEnPage() {
               <div>
                 <h2 className="text-xl font-bold text-gray-900 mb-4">Contact Details</h2>
                 <p className="text-gray-500 text-sm leading-relaxed">
-                  Our team is here to answer questions, explore partnerships, and welcome new volunteers. We respond within 1–2 business days.
+                  Our team is here to answer questions, explore partnerships, and welcome new volunteers.
                 </p>
               </div>
 
               <div className="space-y-4">
                 {[
-                  { icon: MapPin, label: "Address", value: "Zografou, Athens 15772" },
                   { icon: Mail, label: "Email", value: "info.veganfarm@yahoo.com" },
                   { icon: Phone, label: "Phone", value: "+30 694 015 3275" },
-                  { icon: Clock, label: "Hours", value: "Mon–Fri: 10am–6pm" },
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
@@ -119,7 +117,7 @@ export default function ContactEnPage() {
                   <CheckCircle className="h-16 w-16 text-green-500 mb-4" />
                   <h3 className="text-xl font-bold text-gray-900 mb-2">Message sent!</h3>
                   <p className="text-gray-500 max-w-sm">
-                    Thank you for reaching out. Our team will get back to you within 1–2 business days.
+                    Thank you for reaching out. Our team will get back to you soon.
                   </p>
                   <button
                     onClick={() => { setSubmitted(false); setForm({ name: "", email: "", subject: "", message: "", type: "general" }); }}

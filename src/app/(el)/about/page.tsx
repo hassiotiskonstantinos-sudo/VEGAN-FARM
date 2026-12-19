@@ -11,11 +11,7 @@ const values = [
 
 const milestones = [
   { year: "2019", event: "Ξεκινάμε ως αυτοοργανωμένη συλλογικότητα εθελοντών στον Ζωγράφου — τροφοδοσία και πρώτες στειρώσεις." },
-  { year: "2020", event: "Έναρξη καθημερινής τροφοδοσίας σε 15 σημεία της γειτονιάς, δίκτυο 30+ εθελοντών." },
-  { year: "2021", event: "Δημιουργία κτηνιατρικού δικτύου εθελοντών – 100+ στειρώσεις. Πρώτες διασώσεις αγροτικών ζώων." },
-  { year: "2022", event: "Εγκαίνια του vegan αγροκτήματος κοινότητας. Φιλοξενία διασωσμένων κουνελιών, χήνων και χοίρων." },
   { year: "2023", event: "Επίσημη ίδρυση της ΜΚΟ Αδεσποτάκια Ζωγράφου – Vegan Farm Αττικής. Έναρξη κατασκευής υποδομής για σκύλους υιοθεσίας." },
-  { year: "2024", event: "280+ επιτυχημένες υιοθεσίες. Διάσωση ζώων από πλημμύρες και φωτιές." },
 ];
 
 export default function AboutPage() {
@@ -149,12 +145,10 @@ export default function AboutPage() {
 
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+          <div className="grid grid-cols-2 gap-6 text-center max-w-md mx-auto">
             {[
               { icon: Award, label: "ΜΚΟ από 2023" },
               { icon: BookOpen, label: "Δράση από 2019" },
-              { icon: Users, label: "50+ Εθελοντές" },
-              { icon: Leaf, label: "100% Vegan Δράση" },
             ].map((item) => {
               const Icon = item.icon;
               return (

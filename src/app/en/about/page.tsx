@@ -11,11 +11,7 @@ const values = [
 
 const milestones = [
   { year: "2019", event: "We begin as a self-organised volunteer collective in Zografou — feeding strays and first sterilizations." },
-  { year: "2020", event: "Daily feeding launched at 15 neighbourhood spots; network grows to 30+ volunteers." },
-  { year: "2021", event: "Volunteer vet network established — 100+ sterilizations. First farm animal rescues." },
-  { year: "2022", event: "Community vegan farm opens. Rabbits, geese, and pigs rescued and sheltered." },
   { year: "2023", event: "Official NGO registration: Zografou Strays – Vegan Farm Attica. Dog adoption shelter construction begins." },
-  { year: "2024", event: "280+ successful adoptions. Animals rescued from wildfires and floods." },
 ];
 
 export default function AboutEnPage() {
@@ -144,12 +140,10 @@ export default function AboutEnPage() {
 
       <section className="py-12 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+          <div className="grid grid-cols-2 gap-6 text-center max-w-md mx-auto">
             {[
               { icon: Award, label: "NGO since 2023" },
               { icon: BookOpen, label: "Active since 2019" },
-              { icon: Users, label: "50+ Volunteers" },
-              { icon: Leaf, label: "100% Vegan Action" },
             ].map((item) => {
               const Icon = item.icon;
               return (

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import FacebookIcon from "@/components/FacebookIcon";
 import { FACEBOOK_GROUP } from "@/data/site";
-import { Mail, Phone, MapPin, Clock, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, Send, CheckCircle } from "lucide-react";
 
 const inquiryTypes = [
   { key: "general", label: "Γενικό" },
@@ -48,16 +48,14 @@ export default function ContactPage() {
               <div>
                 <h2 className="text-xl font-bold text-gray-900 mb-4">Στοιχεία Επικοινωνίας</h2>
                 <p className="text-gray-500 text-sm leading-relaxed">
-                  Η ομάδα μας είναι εδώ για να απαντήσει σε ερωτήσεις, να εξερευνήσει συνεργασίες και να καλωσορίσει νέους εθελοντές. Απαντάμε εντός 1–2 εργάσιμων ημερών.
+                  Η ομάδα μας είναι εδώ για να απαντήσει σε ερωτήσεις, να εξερευνήσει συνεργασίες και να καλωσορίσει νέους εθελοντές. Θα σας απαντήσουμε σύντομα.
                 </p>
               </div>
 
               <div className="space-y-4">
                 {[
-                  { icon: MapPin, label: "Διεύθυνση", value: "Ζωγράφου, Αθήνα 15772" },
                   { icon: Mail, label: "Email", value: "info.veganfarm@yahoo.com" },
                   { icon: Phone, label: "Τηλέφωνο", value: "+30 694 015 3275" },
-                  { icon: Clock, label: "Ώρες", value: "Δευ–Παρ: 10πμ–6μμ" },
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
@@ -119,7 +117,7 @@ export default function ContactPage() {
                   <CheckCircle className="h-16 w-16 text-green-500 mb-4" />
                   <h3 className="text-xl font-bold text-gray-900 mb-2">Το μήνυμά σου εστάλη!</h3>
                   <p className="text-gray-500 max-w-sm">
-                    Ευχαριστούμε που επικοινώνησες. Η ομάδα μας θα σου απαντήσει εντός 1–2 εργάσιμων ημερών.
+                    Ευχαριστούμε που επικοινώνησες. Η ομάδα μας θα σου απαντήσει σύντομα.
                   </p>
                   <button
                     onClick={() => { setSubmitted(false); setForm({ name: "", email: "", subject: "", message: "", type: "general" }); }}

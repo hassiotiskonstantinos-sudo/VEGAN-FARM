@@ -3,22 +3,22 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, MapPin, Calendar, CheckCircle } from "lucide-react";
+import { ArrowRight, MapPin } from "lucide-react";
 import { programs } from "@/data/programs";
 
 const COPY = {
   el: {
     all: "Όλα", badge: "Προγράμματα & Εκστρατείες", h1: "Τα Προγράμματά μας",
-    sub: "Πραγματικά προγράμματα, πραγματικά αποτελέσματα. Δείτε τι κάνουμε κάθε μέρα και στηρίξτε όποιο πρόγραμμα έχει ανάγκη.",
-    empty: "Δεν υπάρχουν προγράμματα σε αυτή την κατηγορία.", since: "Από", results: "Αποτελέσματα",
+    sub: "Δείτε τι κάνουμε κάθε μέρα και στηρίξτε όποιο πρόγραμμα έχει ανάγκη.",
+    empty: "Δεν υπάρχουν προγράμματα σε αυτή την κατηγορία.",
     urgent: "ΕΠΕΙΓΟΝ", active: "Ενεργό",
     support: "Στήριξε το Πρόγραμμα", donate: "/donate", contact: "/contact",
     ctaH: "Θες να συνεργαστούμε;", ctaP: "Είσαι οργανισμός, σχολείο ή επιχείρηση που θέλει να στηρίξει τη δράση μας; Επικοινώνησε μαζί μας!", ctaBtn: "Επικοινωνία",
   },
   en: {
     all: "All", badge: "Programs & Campaigns", h1: "Our Programs",
-    sub: "Real programs, real results. See what we do every day and support any program that needs help.",
-    empty: "No programs in this category.", since: "Since", results: "Results",
+    sub: "See what we do every day and support any program that needs help.",
+    empty: "No programs in this category.",
     urgent: "URGENT", active: "Active",
     support: "Support this Program", donate: "/en/donate", contact: "/en/contact",
     ctaH: "Want to work with us?", ctaP: "Are you an organisation, school or business that wants to support our work? Get in touch!", ctaBtn: "Contact us",
@@ -82,20 +82,9 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
                       <div className="flex items-center gap-3 mb-3 flex-wrap">
                         <span className="text-xs font-semibold text-green-600 bg-green-50 px-2 py-1 rounded-full">{text.category}</span>
                         <span className="flex items-center gap-1 text-xs text-gray-400"><MapPin className="h-3 w-3" /> {text.location}</span>
-                        <span className="flex items-center gap-1 text-xs text-gray-400"><Calendar className="h-3 w-3" /> {t.since} {p.year}</span>
                       </div>
                       <h3 className="font-bold text-gray-900 text-xl mb-2">{text.title}</h3>
                       <p className="text-gray-500 text-sm mb-4">{text.description}</p>
-                      <div className="bg-green-50 rounded-xl p-4 mb-4">
-                        <p className="text-xs font-bold text-green-700 uppercase tracking-wide mb-2">{t.results}</p>
-                        <ul className="space-y-1.5">
-                          {text.impact.map((item) => (
-                            <li key={item} className="flex items-center gap-2 text-sm text-gray-700">
-                              <CheckCircle className="h-3.5 w-3.5 text-green-500 shrink-0" />{item}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
                       <div className="mt-auto" />
                       <Link href={p.campaignId ? `${t.donate}?campaign=${p.campaignId}` : t.donate}
                         className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2.5 rounded-full text-sm text-center flex items-center justify-center gap-2 transition-colors">

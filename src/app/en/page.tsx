@@ -1,14 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Heart, PawPrint, Users, Home as HomeIcon, ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
 import ActionsCarousel from "@/components/ActionsCarousel";
-
-const stats = [
-  { label: "Animals Rescued", value: "1,200+", icon: PawPrint },
-  { label: "Successful Adoptions", value: "850+", icon: Heart },
-  { label: "Volunteers", value: "300+", icon: Users },
-  { label: "Families Helped", value: "120+", icon: HomeIcon },
-];
 
 const campaigns = [
   {
@@ -38,11 +31,7 @@ const campaigns = [
 ];
 
 const whyUs = [
-  "100% of donations go directly to animals and programs",
-  "Transparent financial management",
   "Registered NGO in Greece",
-  "300+ active volunteers in Zografou",
-  "Partnership with local veterinarians",
   "Active since 2019, officially registered as NGO in 2023",
 ];
 
@@ -90,28 +79,6 @@ export default function HomeEn() {
 
       <ActionsCarousel locale="en" />
 
-      {/* Stats */}
-      <section className="bg-green-50 py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-            {stats.map((stat) => {
-              const Icon = stat.icon;
-              return (
-                <div key={stat.label} className="text-center bg-white rounded-2xl p-6 shadow-sm border border-green-100">
-                  <div className="flex justify-center mb-3">
-                    <div className="bg-green-100 rounded-full p-3">
-                      <Icon className="h-6 w-6 text-green-600" />
-                    </div>
-                  </div>
-                  <div className="text-2xl sm:text-3xl font-bold text-green-800">{stat.value}</div>
-                  <div className="text-sm text-gray-500 mt-1">{stat.label}</div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* Mission */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -122,7 +89,7 @@ export default function HomeEn() {
                 Strays with Dignity,<br />Community with Conscience
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                In Zografou, hundreds of stray animals live on the streets without care.
+                In Zografou, stray animals live on the streets without care.
                 We rescue them, provide medical treatment, and find them loving homes.
                 Our Vegan Farm educates the community in sustainable living without animal exploitation.
               </p>
@@ -232,12 +199,11 @@ export default function HomeEn() {
           <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Make a Difference Today</h2>
           <p className="text-green-100 text-lg mb-8 max-w-2xl mx-auto">
-            €10 pays for a vaccine. €25 covers a sterilization. €100 funds emergency surgery.
-            Every amount matters.
+            Every amount matters. Support the care, rescue and housing of our animals.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/en/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">One-time Donation</Link>
-            <Link href="/en/donate?type=monthly" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">Monthly Support</Link>
+            <Link href="/en/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">Donate</Link>
+            <Link href="/en/projects" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">See Our Programs</Link>
           </div>
         </div>
       </section>
