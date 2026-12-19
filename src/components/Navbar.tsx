@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import FarmLogoMark from "@/components/FarmLogoMark";
 import { Menu, X } from "lucide-react";
 import LogoMark from "@/components/LogoMark";
 import FacebookIcon from "@/components/FacebookIcon";
@@ -28,8 +27,8 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20 lg:h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 sm:gap-4">
-            {isFarm ? <FarmLogoMark className="h-12 sm:h-14 w-auto shrink-0" /> : <LogoMark className="h-14 sm:h-16 w-auto shrink-0" />}
-            <div className={`leading-none whitespace-nowrap ${isFarm ? "[&>span:nth-child(-n+2)]:!text-green-800 [&>span:nth-child(3)]:!text-orange-400" : ""}`}>
+            <LogoMark className="h-14 sm:h-16 w-auto shrink-0" />
+            <div className={`leading-none whitespace-nowrap ${isFarm ? "[&>span:nth-child(3)]:!text-orange-500" : ""}`}>
               <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "Φάρμα των Ζώων" : "Αδεσποτάκια"}</span>
               <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "" : "Ζωγράφου"}</span>
               <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">{isFarm ? "Vegan Farm" : "Vegan Farm Αττικής"}</span>

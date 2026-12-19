@@ -16,7 +16,7 @@ export default function FarmGallery({ photos, alt }: { photos: string[]; alt: st
 
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      <div className="relative aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden bg-zinc-800 ">
+      <div className="relative aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden bg-white/50 ">
         {photos.map((p, n) => (
           <div key={p} className={`absolute inset-0 transition-opacity duration-700 ${n === i ? "opacity-100" : "opacity-0"}`}>
             <Image src={p} alt="" fill sizes="100vw" className="object-cover blur-2xl scale-110 opacity-60" />
