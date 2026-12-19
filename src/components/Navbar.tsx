@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import LogoMark from "@/components/LogoMark";
 import FacebookIcon from "@/components/FacebookIcon";
@@ -10,7 +9,6 @@ import { FACEBOOK_GROUP } from "@/data/site";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const isFarm = (usePathname() ?? "").startsWith("/farm");
 
   const links = [
     { href: "/", label: "Αρχική" },
@@ -28,12 +26,12 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 sm:gap-4">
             <LogoMark className="h-14 sm:h-16 w-auto shrink-0" />
-            <div className={`leading-none whitespace-nowrap ${isFarm ? "[&>span:nth-child(3)]:!text-orange-500" : ""}`}>
-              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "Φάρμα των Ζώων" : "Αδεσποτάκια"}</span>
-              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "" : "Ζωγράφου"}</span>
-              <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">{isFarm ? "Vegan Farm" : "Vegan Farm Αττικής"}</span>
+            <div className="leading-none">
+              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">Αδεσποτάκια</span>
+              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">Ζωγράφου</span>
+              <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">Vegan Farm Αττικής</span>
             </div>
-            {!isFarm && <span className="text-sm font-semibold text-green-600 hidden xl:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>}
+            <span className="text-sm font-semibold text-green-600 hidden xl:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>
           </Link>
 
           {/* Desktop Links */}
