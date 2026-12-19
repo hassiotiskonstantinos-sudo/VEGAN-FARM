@@ -85,6 +85,9 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
               <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="border-2 border-white/80 hover:bg-white/10 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
                 <InstagramIcon className="h-5 w-5" /> Instagram
               </a>
+              <a href={FACEBOOK_GROUP} target="_blank" rel="noopener noreferrer" className="border-2 border-white/80 hover:bg-white/10 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
+                <FacebookIcon className="h-5 w-5" /> Facebook
+              </a>
             </div>
           </div>
           <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl ring-8 ring-white/30">

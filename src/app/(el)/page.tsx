@@ -2,6 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, CheckCircle } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
+import FacebookIcon from "@/components/FacebookIcon";
+import InstagramIcon from "@/components/InstagramIcon";
+import { FACEBOOK_GROUP, INSTAGRAM } from "@/data/site";
 import ActionsCarousel from "@/components/ActionsCarousel";
 import SupportBanner from "@/components/SupportBanner";
 import OurWorkVideo from "@/components/OurWorkVideo";
@@ -76,12 +79,20 @@ export default function Home() {
             για μια καλύτερη κοινότητα.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-8 py-4 rounded-full text-lg text-center transition-colors">
+            <Link href="/donate" className="bg-pink-500 text-white hover:bg-pink-600 font-bold px-8 py-4 rounded-full text-lg text-center transition-colors">
               Κάνε Δωρεά
             </Link>
             <Link href="/actions" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-full text-lg text-center transition-colors">
               Δες τις Δράσεις
             </Link>
+            <div className="flex gap-3 justify-center">
+              <a href={FACEBOOK_GROUP} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="bg-white text-[#1877F2] hover:bg-green-50 rounded-full w-14 h-14 flex items-center justify-center transition-colors">
+                <FacebookIcon className="h-7 w-7" />
+              </a>
+              <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="bg-white text-pink-600 hover:bg-green-50 rounded-full w-14 h-14 flex items-center justify-center transition-colors">
+                <InstagramIcon className="h-7 w-7" />
+              </a>
+            </div>
           </div>
         </div>
       </section>

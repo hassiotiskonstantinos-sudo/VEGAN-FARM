@@ -49,21 +49,6 @@ export default function Navbar() {
               </Link>
             ))}
             <Link
-              href="/donate"
-              className="bg-pink-500 hover:bg-pink-600 text-white whitespace-nowrap px-5 xl:px-6 py-3 rounded-full text-base font-semibold transition-colors"
-            >
-              Βοήθησε Τώρα
-            </Link>
-            <a
-              href={FACEBOOK_GROUP}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              className="text-[#1877F2] hover:opacity-80 transition-opacity"
-            >
-              <FacebookIcon className="h-7 w-7" />
-            </a>
-            <Link
               href="/en"
               className="text-sm font-semibold text-gray-500 hover:text-green-700 border border-gray-300 px-3 py-1.5 rounded-full transition-colors"
             >
