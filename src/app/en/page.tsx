@@ -16,7 +16,7 @@ const campaigns = [
     description: "Sterilizations, vaccinations, and emergency surgeries for stray animals in Zografou.",
     goal: 8000,
     raised: 5200,
-    image: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80",
+    image: "/images/cat-orange-cone.jpg",
     category: "Veterinary",
     urgent: true,
   },
@@ -26,7 +26,7 @@ const campaigns = [
     description: "Building a sustainable farm to educate children and produce fresh vegetables for the neighbourhood.",
     goal: 15000,
     raised: 9400,
-    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80",
+    image: "/images/sheep-rescued.jpg",
     category: "Farm",
     urgent: false,
   },
@@ -36,7 +36,7 @@ const campaigns = [
     description: "We need €5,000 more to complete the construction of a dog shelter for animals awaiting adoption. We have already contributed €10,000!",
     goal: 5000,
     raised: 0,
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image: "/images/dog-happy.jpg",
     category: "Infrastructure",
     urgent: true,
   },
@@ -60,8 +60,8 @@ export default function HomeEn() {
           {[
             { src: "/images/pigs-farm.jpeg", alt: "Rescued pigs from illegal farm" },
             { src: "/images/goats-shelter.jpeg", alt: "Rescued goats from wildfire" },
-            { src: "https://images.unsplash.com/photo-1601979031925-424e53b6caaa?w=600&q=80", alt: "Rescued dog in shelter" },
-            { src: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80", alt: "Rescued dogs" },
+            { src: "/images/dog-happy.jpg", alt: "Rescued dog" },
+            { src: "/images/kittens-carrier.jpg", alt: "Rescued kittens" },
           ].map((img, i) => (
             <div key={i} className="relative overflow-hidden">
               <Image src={img.src} alt={img.alt} fill className="object-cover" priority={i < 2} />

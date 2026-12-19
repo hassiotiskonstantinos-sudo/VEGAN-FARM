@@ -17,7 +17,7 @@ const campaigns = [
     description: "Στειρώσεις, εμβολιασμοί και επείγουσες χειρουργικές επεμβάσεις για αδέσποτα ζώα του Ζωγράφου.",
     goal: 8000,
     raised: 5200,
-    image: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80",
+    image: "/images/cat-orange-cone.jpg",
     category: "Κτηνιατρική",
     urgent: true,
   },
@@ -27,7 +27,7 @@ const campaigns = [
     description: "Δημιουργία βιώσιμου αγροκτήματος για εκπαίδευση παιδιών και παραγωγή τροφίμων για τη γειτονιά.",
     goal: 15000,
     raised: 9400,
-    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80",
+    image: "/images/sheep-rescued.jpg",
     category: "Αγρόκτημα",
     urgent: false,
   },
@@ -37,7 +37,7 @@ const campaigns = [
     description: "Χρειαζόμαστε €5.000 ακόμα για να ολοκληρώσουμε την κατασκευή χώρου φιλοξενίας σκύλων προς υιοθεσία. Έχουμε ήδη δώσει €10.000!",
     goal: 5000,
     raised: 0,
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    image: "/images/dog-happy.jpg",
     category: "Υποδομή",
     urgent: true,
   },
@@ -62,8 +62,8 @@ export default function Home() {
           {[
             { src: "/images/pigs-farm.jpeg", alt: "Διασωσμένα χοιρινά από παράνομο εκτροφείο" },
             { src: "/images/goats-shelter.jpeg", alt: "Διασωσμένες κατσίκες από φωτιά" },
-            { src: "https://images.unsplash.com/photo-1601979031925-424e53b6caaa?w=600&q=80", alt: "Διασωσμένος σκύλος σε καταφύγιο" },
-            { src: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80", alt: "Διασωσμένα σκυλιά" },
+            { src: "/images/dog-happy.jpg", alt: "Διασωσμένος σκύλος" },
+            { src: "/images/kittens-carrier.jpg", alt: "Διασωσμένα γατάκια" },
           ].map((img, i) => (
             <div key={i} className="relative overflow-hidden">
               <Image src={img.src} alt={img.alt} fill className="object-cover" priority={i < 2} />
