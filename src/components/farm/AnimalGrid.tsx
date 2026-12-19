@@ -40,11 +40,11 @@ export default function AnimalGrid({ locale }: { locale: FarmLocale }) {
         })}
       </div>
 
-      <ul className="grid grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-8 sm:gap-x-6">
+      <ul className="grid grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-10 sm:gap-x-8">
         {shown.map((a, i) => (
           <li key={a.slug} className="f-card">
-            <button onClick={() => setOpen(i)} className="block w-full text-left">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-[var(--f-line)]">
+            <button onClick={() => setOpen(i)} className={`f-polaroid f-tilt-${i % 3} block w-full text-left rounded-[3px]`}>
+              <div className="relative aspect-[4/5] overflow-hidden bg-[var(--f-line)]">
                 <Image
                   src={a.photos[0].src}
                   alt={a.photos[0].alt[locale]}
@@ -54,7 +54,7 @@ export default function AnimalGrid({ locale }: { locale: FarmLocale }) {
                   style={{ objectPosition: a.photos[0].position ?? "center" }}
                 />
               </div>
-              <div className="mt-3">
+              <div className="px-1 py-3">
                 {a.name && <h3 className="text-xl font-semibold">{a.name[locale]}</h3>}
                 <p className="text-[0.8rem] font-bold uppercase tracking-[0.12em] text-[var(--f-burnt)]">{SPECIES_LABEL[a.species][locale]}</p>
                 {a.shortStory && <p className="text-[var(--f-muted)] mt-1">{a.shortStory[locale]}</p>}

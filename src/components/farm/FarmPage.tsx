@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import "./farm.css";
+import HeroSlides from "@/components/farm/HeroSlides";
+import ShopInterest from "@/components/farm/ShopInterest";
 import AnimalGrid from "@/components/farm/AnimalGrid";
 import GalleryGrid from "@/components/farm/GalleryGrid";
 import CopyIban from "@/components/farm/CopyIban";
@@ -20,34 +22,27 @@ export default function FarmPage({ locale }: { locale: FarmLocale }) {
 
   return (
     <div className="farm-page">
-      {/* 1. Hero */}
-      <section className="mx-auto max-w-7xl px-5 sm:px-8 pt-10 pb-14 lg:pt-16 lg:pb-20 grid lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-center">
-        <div>
-          <p className="f-eyebrow">{t.eyebrow}</p>
-          <h1 className="mt-4 text-[2.9rem] sm:text-6xl lg:text-7xl font-semibold text-[var(--f-forest)]">{t.h1}</h1>
-          <p className="mt-6 text-xl max-w-xl text-[var(--f-muted)]">{t.heroText}</p>
-          <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
+      {/* 1. Hero: full-bleed photo slideshow */}
+      <section className="relative isolate min-h-[88vh] sm:min-h-[92vh] flex items-end overflow-hidden text-white">
+        <HeroSlides locale={locale} labels={t.slideshow} />
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 pb-24 sm:pb-28 pt-40">
+          <p className="inline-block rounded-full bg-[var(--f-orange)] px-4 py-1 text-[0.8rem] font-bold uppercase tracking-[0.14em] text-[var(--f-ink)]">{t.heroKicker}</p>
+          <h1 className="mt-5 text-[3.2rem] sm:text-7xl lg:text-[6.5rem] font-semibold leading-[1.02] [text-shadow:0_2px_24px_rgba(0,0,0,.35)]">
+            {t.heroH1a}<br /><em className="font-medium text-[var(--f-orange)]">{t.heroH1b}</em>
+          </h1>
+          <p className="mt-6 text-lg sm:text-xl max-w-xl text-white/95">{t.heroText}</p>
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Link href={t.donateHref} className="f-btn">{t.support}</Link>
             {FARM_FLAGS.visits && (
-              <Link href={t.contactHref} className="inline-flex items-center justify-center rounded-full border-2 border-[var(--f-forest)] px-7 py-3 font-bold text-[var(--f-forest)] hover:bg-[var(--f-forest)] hover:text-[var(--f-cream)] transition-colors">{t.visitCta}</Link>
+              <Link href={t.contactHref} className="inline-flex items-center justify-center rounded-full border-2 border-white px-7 py-3 font-bold text-white hover:bg-white hover:text-[var(--f-forest)] transition-colors">{t.visitCta}</Link>
             )}
-            <a href="#residents" className="f-link">{t.meet}</a>
+            <a href="#residents" className="font-semibold text-white underline underline-offset-4 hover:text-[var(--f-orange)]">{t.meet}</a>
           </div>
         </div>
-        <div className="relative">
-          <div className="absolute -right-3 -bottom-3 h-full w-full rounded-md border-2 border-[var(--f-orange)]" aria-hidden="true" />
-          <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-[var(--f-line)]">
-            <Image
-              src="/images/goat-handfed.jpeg"
-              alt={locale === "el" ? "Μικρή γκρίζα κατσίκα κοιτάζει την κάμερα και τρώει σπόρους από ανοιχτή παλάμη" : "A young grey goat looking at the camera while eating seeds from an open hand"}
-              fill
-              priority
-              sizes="(min-width:1024px) 46vw, 92vw"
-              className="object-cover"
-              style={{ objectPosition: "50% 35%" }}
-            />
-          </div>
-        </div>
+        {/* torn-paper edge */}
+        <svg className="absolute bottom-[-1px] left-0 z-10 w-full h-10 sm:h-14 text-[var(--f-paper)]" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+          <path fill="currentColor" d="M0 60V28l40 6 50-9 60 11 70-10 55 8 80-12 65 9 75-8 60 10 85-11 70 9 60-7 90 10 70-9 55 8 80-10 75 9 65-8 70 10 60-7 75 8 85-10 60 8V60z" />
+        </svg>
       </section>
 
       {/* 2. Mission */}
@@ -119,6 +114,23 @@ export default function FarmPage({ locale }: { locale: FarmLocale }) {
         <GalleryGrid locale={locale} />
       </section>
 
+      {/* 5b. Shop interest */}
+      <section id="shop" className="bg-[var(--f-paper)] border-t border-[var(--f-line)] scroll-mt-24">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 py-16 lg:py-24 grid gap-10 lg:grid-cols-[0.9fr_1.1fr] items-start">
+          <div>
+            <p className="f-eyebrow">{t.shopLink}</p>
+            <h2 className="mt-3 text-4xl sm:text-5xl font-semibold text-[var(--f-forest)]">{t.shopH}</h2>
+            <p className="mt-5 text-lg text-[var(--f-muted)] max-w-[48ch]">{t.shopText}</p>
+            <div className="mt-8 flex gap-4" aria-hidden="true">
+              <Image src="/images/sheep-rescued.jpg" alt="" width={140} height={140} className="h-28 w-28 rounded-full object-cover ring-4 ring-[var(--f-orange)]" />
+              <Image src="/images/lamb-hay.jpeg" alt="" width={140} height={140} className="h-28 w-28 rounded-full object-cover ring-4 ring-[var(--f-forest)] -ml-6" />
+              <Image src="/images/goat-handfed.jpeg" alt="" width={140} height={140} className="h-28 w-28 rounded-full object-cover ring-4 ring-[var(--f-orange)] -ml-6" />
+            </div>
+          </div>
+          <ShopInterest locale={locale} />
+        </div>
+      </section>
+
       {/* 6. Press */}
       <section className="border-y border-[var(--f-line)] bg-[var(--f-paper)]">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 py-10">
@@ -143,6 +155,7 @@ export default function FarmPage({ locale }: { locale: FarmLocale }) {
             {FARM_FLAGS.visits && (
               <Link href={t.contactHref} className="inline-flex items-center justify-center rounded-full border-2 border-[var(--f-cream)] px-7 py-3 font-bold hover:bg-[var(--f-cream)] hover:text-[var(--f-forest)] transition-colors">{t.visitCta}</Link>
             )}
+            <a href="#shop" className="font-semibold hover:text-[var(--f-orange)]">{t.shopLink}</a>
             <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-semibold hover:text-[var(--f-orange)]"><InstagramIcon className="h-5 w-5" /> Instagram</a>
             <a href={FACEBOOK_GROUP} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-semibold hover:text-[var(--f-orange)]"><FacebookIcon className="h-5 w-5" /> Facebook</a>
           </div>

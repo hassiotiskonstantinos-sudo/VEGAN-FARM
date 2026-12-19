@@ -64,3 +64,23 @@
 @media (prefers-reduced-motion: reduce) {
   .farm-page * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+/* Hero slideshow: crossfade + slow zoom */
+.farm-page .f-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s ease; }
+.farm-page .f-slide.is-on { opacity: 1; z-index: 1; }
+.farm-page .f-slide img { transform: scale(1); }
+.farm-page .f-slide.is-on img { animation: f-zoom 9s ease-out forwards; }
+@keyframes f-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+
+/* Polaroid cards */
+.farm-page .f-polaroid { background: #fffdf8; padding: .6rem .6rem 0; box-shadow: 0 10px 24px -12px rgba(36,28,21,.45); transition: transform .3s ease; }
+.farm-page .f-tilt-0 { transform: rotate(-1.6deg); }
+.farm-page .f-tilt-1 { transform: rotate(1.2deg); }
+.farm-page .f-tilt-2 { transform: rotate(-.6deg); }
+.farm-page .f-polaroid:hover { transform: rotate(0) scale(1.02); }
+
+/* Masonry gallery */
+.farm-page .f-masonry { column-gap: .75rem; columns: 2; }
+@media (min-width: 768px) { .farm-page .f-masonry { columns: 3; } }
+@media (min-width: 1100px) { .farm-page .f-masonry { columns: 4; } }
+.farm-page .f-masonry > li { break-inside: avoid; margin-bottom: .75rem; }
