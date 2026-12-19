@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, PawPrint } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import LogoMark from "@/components/LogoMark";
 import FacebookIcon from "@/components/FacebookIcon";
 import { FACEBOOK_GROUP } from "@/data/site";
 
@@ -23,13 +24,11 @@ export default function NavbarEn() {
         <div className="flex justify-between items-center h-20 lg:h-24">
           {/* Logo */}
           <Link href="/en" className="flex items-center gap-3 sm:gap-4">
-            <div className="bg-green-600 rounded-full p-2.5 sm:p-3">
-              <PawPrint className="h-7 w-7 sm:h-9 sm:w-9 text-white" />
-            </div>
+            <LogoMark className="h-12 w-12 sm:h-16 sm:w-16 shrink-0" />
             <div className="leading-none">
-              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Zografou</span>
-              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Strays</span>
-              <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">Vegan Farm Attica</span>
+              <span className="font-logo font-extrabold text-xl sm:text-2xl text-green-900 block">Zografou</span>
+              <span className="font-logo font-extrabold text-xl sm:text-2xl text-green-900 block">Strays</span>
+              <span className="font-logo text-xs sm:text-sm text-green-700 font-semibold block mt-1">Vegan Farm Attica</span>
             </div>
             <span className="text-sm font-semibold text-green-600 hidden xl:block bg-green-50 px-3 py-1 rounded-full">NGO</span>
           </Link>

@@ -28,3 +28,7 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+.font-logo {
+  font-family: var(--font-logo), Arial, Helvetica, sans-serif;
+}
