@@ -7,7 +7,7 @@ function SuccessContent({ searchParams }: { searchParams: Record<string, string>
   const monthly = searchParams.monthly === "true";
 
   return (
-    <div className="min-h-screen bg-green-50 flex items-center justify-center px-4 py-16">
+    <div className="min-h-screen bg-green-50 flex items-center justify-center px-4 py-10">
       <div className="max-w-md w-full">
         <div className="bg-white rounded-3xl shadow-sm border border-gray-100 p-10 text-center">
           <div className="flex justify-center mb-6">

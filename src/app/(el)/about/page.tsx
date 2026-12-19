@@ -17,7 +17,7 @@ const milestones = [
 export default function AboutPage() {
   return (
     <div>
-      <section className="relative text-white py-20 overflow-hidden">
+      <section className="relative text-white py-12 overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/images/vegan-farm-collage.jpeg"
@@ -38,9 +38,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-green-50 rounded-3xl p-8">
               <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                 <Sprout className="h-6 w-6 text-green-600" />
@@ -63,9 +63,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-gray-50">
+      <section className="py-10 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Τι Πιστεύουμε</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-2">Οι Αξίες μας</h2>
           </div>
@@ -86,34 +86,28 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Το Ταξίδι μας</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-2">Σταθμοί</h2>
           </div>
-          <div className="relative">
-            <div className="absolute left-6 top-0 bottom-0 w-0.5 bg-green-100" />
-            <div className="space-y-8">
-              {milestones.map((m) => (
-                <div key={m.year} className="flex gap-6 relative">
-                  <div className="bg-green-600 text-white text-sm font-bold rounded-full w-12 h-12 flex items-center justify-center shrink-0 z-10">
-                    {m.year.slice(2)}
-                  </div>
-                  <div className="bg-gray-50 rounded-xl p-4 flex-1 border border-gray-100">
-                    <span className="text-green-600 font-bold text-sm">{m.year}</span>
-                    <p className="text-gray-700 mt-1">{m.event}</p>
-                  </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {milestones.map((m) => (
+              <div key={m.year} className="flex gap-4 items-start bg-gray-50 rounded-xl p-5 border border-gray-100">
+                <div className="bg-green-600 text-white text-sm font-bold rounded-full w-12 h-12 flex items-center justify-center shrink-0">
+                  {m.year}
                 </div>
-              ))}
-            </div>
+                <p className="text-gray-700">{m.event}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
-      <section className="py-16 bg-white border-t border-gray-100">
+      <section className="py-10 bg-white border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10">
+          <div className="text-center mb-6">
             <span className="text-yellow-600 font-semibold text-sm uppercase tracking-wide">Αναγνώριση</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-2">Βραβεία & Διακρίσεις</h2>
           </div>
@@ -143,7 +137,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-12 bg-white border-t border-gray-100">
+      <section className="py-8 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 gap-6 text-center max-w-md mx-auto">
             {[
@@ -162,7 +156,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="py-16 bg-green-700 text-white">
+      <section className="py-10 bg-green-700 text-white">
         <div className="max-w-2xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold mb-3">Γίνε μέρος της Αποστολής μας</h2>
           <p className="text-green-100 mb-6">Είτε δωρίσεις, εθελοντεύσεις ή απλά μοιραστείς τη δράση μας — κάθε βοήθεια μετράει.</p>

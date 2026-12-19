@@ -39,7 +39,7 @@ export default function HomeEn() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative text-white overflow-hidden min-h-[600px] sm:min-h-[700px] flex items-center">
+      <section className="relative text-white overflow-hidden min-h-[420px] sm:min-h-[520px] flex items-center">
         <div className="absolute inset-0 grid grid-cols-2 sm:grid-cols-4">
           {[
             { src: "/images/pigs-farm.jpeg", alt: "Rescued pigs from illegal farm" },
@@ -53,7 +53,7 @@ export default function HomeEn() {
           ))}
         </div>
         <div className="absolute inset-0 bg-green-950/70" />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 text-center">
           <span className="inline-block bg-green-500/30 border border-green-400/40 text-green-100 text-xs font-semibold px-3 py-1 rounded-full mb-6 uppercase tracking-wide">
             NGO · Zografou, Athens
           </span>
@@ -80,9 +80,9 @@ export default function HomeEn() {
       <ActionsCarousel locale="en" />
 
       {/* Mission */}
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Our Mission</span>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-6">
@@ -124,9 +124,9 @@ export default function HomeEn() {
       </section>
 
       {/* Featured Campaigns */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Programs &amp; Campaigns</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-4">Support Our Work</h2>
             <p className="text-gray-500 max-w-xl mx-auto">
@@ -168,9 +168,9 @@ export default function HomeEn() {
       </section>
 
       {/* Photo Grid */}
-      <section className="py-16 bg-white">
+      <section className="py-10 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10">
+          <div className="text-center mb-6">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Our Daily Work</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-2">Moments from the Field</h2>
           </div>
@@ -194,7 +194,7 @@ export default function HomeEn() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
+      <section className="py-12 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Make a Difference Today</h2>

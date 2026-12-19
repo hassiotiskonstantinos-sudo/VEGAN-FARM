@@ -3,7 +3,7 @@ import { XCircle, ArrowRight } from "lucide-react";
 
 export default function DonationCancelPage() {
   return (
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4 py-16">
+    <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4 py-10">
       <div className="max-w-md w-full text-center bg-white rounded-3xl shadow-sm border border-gray-100 p-10">
         <div className="flex justify-center mb-6">
           <div className="bg-orange-100 rounded-full p-5">

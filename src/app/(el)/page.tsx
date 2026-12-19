@@ -40,7 +40,7 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative text-white overflow-hidden min-h-[600px] sm:min-h-[700px] flex items-center">
+      <section className="relative text-white overflow-hidden min-h-[420px] sm:min-h-[520px] flex items-center">
         {/* Background collage — 4 real rescued animals */}
         <div className="absolute inset-0 grid grid-cols-2 sm:grid-cols-4">
           {[
@@ -59,7 +59,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-green-950/70" />
 
         {/* Text overlay */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 text-center">
           <span className="inline-block bg-green-500/30 border border-green-400/40 text-green-100 text-xs font-semibold px-3 py-1 rounded-full mb-6 uppercase tracking-wide">
             ΜΚΟ · Ζωγράφου, Αθήνα
           </span>
@@ -87,9 +87,9 @@ export default function Home() {
       <ActionsCarousel locale="el" />
 
       {/* Mission */}
-      <section className="py-20 bg-white">
+      <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Η Αποστολή μας</span>
               <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-6">
@@ -132,9 +132,9 @@ export default function Home() {
       </section>
 
       {/* Featured Campaigns */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-12 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Προγράμματα &amp; Εκστρατείες</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-4">Στήριξε τις Δράσεις μας</h2>
             <p className="text-gray-500 max-w-xl mx-auto">
@@ -176,9 +176,9 @@ export default function Home() {
       </section>
 
       {/* Photo Grid */}
-      <section className="py-16 bg-white">
+      <section className="py-10 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10">
+          <div className="text-center mb-6">
             <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Η Καθημερινότητά μας</span>
             <h2 className="text-3xl font-bold text-gray-900 mt-2">Στιγμές από το Έργο μας</h2>
           </div>
@@ -202,7 +202,7 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
+      <section className="py-12 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
         <div className="max-w-4xl mx-auto px-4 text-center">
           <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Κάνε τη Διαφορά Σήμερα</h2>
@@ -217,7 +217,7 @@ export default function Home() {
       </section>
 
       {/* Newsletter */}
-      <section className="py-16 bg-green-50 border-t border-green-100">
+      <section className="py-10 bg-green-50 border-t border-green-100">
         <div className="max-w-2xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-2">Μείνε Ενημερωμένος</h2>
           <p className="text-gray-500 mb-6">

@@ -33,7 +33,7 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <section className="relative text-white py-20 overflow-hidden">
+      <section className="relative text-white py-12 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/sheep-farm.jpeg" alt="" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-green-950/70" />
@@ -62,10 +62,10 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
         </div>
       </section>
 
-      <section className="py-12">
+      <section className="py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {filtered.length === 0 ? (
-            <p className="text-center text-gray-400 py-20">{t.empty}</p>
+            <p className="text-center text-gray-400 py-12">{t.empty}</p>
           ) : (
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {filtered.map((p) => {
@@ -99,7 +99,7 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
         </div>
       </section>
 
-      <section className="py-16 bg-green-50 border-t border-green-100">
+      <section className="py-10 bg-green-50 border-t border-green-100">
         <div className="max-w-2xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">{t.ctaH}</h2>
           <p className="text-gray-500 mb-6">{t.ctaP}</p>

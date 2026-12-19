@@ -25,7 +25,7 @@ function DonateContent() {
   const campaignName = campaignId ? (CAMPAIGNS[campaignId] ?? "Γενικό Ταμείο") : "Γενικό Ταμείο";
   return (
     <div className="min-h-screen bg-gray-50">
-      <section className="relative text-white py-20 overflow-hidden">
+      <section className="relative text-white py-12 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/lamb-feeding.jpeg" alt="" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-green-950/70" />
@@ -41,7 +41,7 @@ function DonateContent() {
         </div>
       </section>
 
-      <section className="py-12">
+      <section className="py-8">
         <div className="max-w-xl mx-auto px-4">
 
           <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 sm:p-8">

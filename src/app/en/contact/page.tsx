@@ -25,7 +25,7 @@ export default function ContactEnPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <section className="relative text-white py-20 overflow-hidden">
+      <section className="relative text-white py-12 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/cat-garden.jpeg" alt="" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-green-950/70" />
@@ -41,9 +41,9 @@ export default function ContactEnPage() {
         </div>
       </section>
 
-      <section className="py-16">
+      <section className="py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             <div className="space-y-6">
               <div>
                 <h2 className="text-xl font-bold text-gray-900 mb-4">Contact Details</h2>

@@ -26,7 +26,7 @@ export default function ActionsCarousel({ locale }: { locale: "el" | "en" }) {
   const go = (n: number) => setIndex((n + slides.length) % slides.length);
 
   return (
-    <section className="bg-white py-12 sm:py-16">
+    <section className="bg-white py-8 sm:py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-8">
           <div>
