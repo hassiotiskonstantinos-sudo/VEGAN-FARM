@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, PawPrint } from "lucide-react";
+import FacebookIcon from "@/components/FacebookIcon";
+import { FACEBOOK_GROUP } from "@/data/site";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -10,7 +12,7 @@ export default function Navbar() {
   const links = [
     { href: "/", label: "Αρχική" },
     { href: "/about", label: "Σχετικά" },
-    { href: "/campaigns", label: "Εκστρατείες" },
+    { href: "/actions", label: "Δράσεις" },
     { href: "/projects", label: "Προγράμματα" },
     { href: "/contact", label: "Επικοινωνία" },
   ];
@@ -24,30 +26,40 @@ export default function Navbar() {
             <div className="bg-green-600 rounded-full p-2.5 sm:p-3">
               <PawPrint className="h-7 w-7 sm:h-9 sm:w-9 text-white" />
             </div>
-            <div className="leading-tight">
-              <span className="font-bold text-lg sm:text-2xl text-green-800 block">Zografou Stray</span>
-              <span className="text-sm sm:text-base text-green-600 font-medium block">Vegan Farm</span>
+            <div className="leading-none">
+              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Αδεσποτάκια</span>
+              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Ζωγράφου</span>
+              <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">Vegan Farm Αττικής</span>
             </div>
-            <span className="text-sm font-semibold text-green-600 hidden sm:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>
+            <span className="text-sm font-semibold text-green-600 hidden xl:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden md:flex items-center gap-5 lg:gap-8">
+          <div className="hidden lg:flex items-center gap-4 xl:gap-8">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-gray-700 hover:text-green-700 font-medium text-base lg:text-lg transition-colors"
+                className="text-gray-700 hover:text-green-700 font-medium text-[15px] xl:text-lg transition-colors"
               >
                 {link.label}
               </Link>
             ))}
             <Link
               href="/donate"
-              className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full text-base font-semibold transition-colors"
+              className="bg-green-600 hover:bg-green-700 text-white px-5 xl:px-6 py-3 rounded-full text-base font-semibold transition-colors"
             >
               Βοήθησε Τώρα
             </Link>
+            <a
+              href={FACEBOOK_GROUP}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className="text-[#1877F2] hover:opacity-80 transition-opacity"
+            >
+              <FacebookIcon className="h-7 w-7" />
+            </a>
             <Link
               href="/en"
               className="text-sm font-semibold text-gray-500 hover:text-green-700 border border-gray-300 px-3 py-1.5 rounded-full transition-colors"
@@ -58,7 +70,7 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2 text-gray-600"
+            className="lg:hidden p-2 text-gray-600"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Εναλλαγή μενού"
           >
@@ -68,7 +80,7 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden py-5 border-t border-gray-100">
+          <div className="lg:hidden py-5 border-t border-gray-100">
             <div className="flex flex-col gap-3">
               {links.map((link) => (
                 <Link
@@ -87,6 +99,9 @@ export default function Navbar() {
               >
                 Βοήθησε Τώρα
               </Link>
+              <a href={FACEBOOK_GROUP} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 text-[#1877F2] font-medium text-lg py-1">
+                <FacebookIcon className="h-6 w-6" /> Facebook
+              </a>
             </div>
           </div>
         )}

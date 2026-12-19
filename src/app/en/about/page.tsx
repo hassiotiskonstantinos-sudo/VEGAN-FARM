@@ -14,7 +14,7 @@ const milestones = [
   { year: "2020", event: "Daily feeding launched at 15 neighbourhood spots; network grows to 30+ volunteers." },
   { year: "2021", event: "Volunteer vet network established — 100+ sterilizations. First farm animal rescues." },
   { year: "2022", event: "Community vegan farm opens. Rabbits, geese, and pigs rescued and sheltered." },
-  { year: "2023", event: "Official NGO registration: Zografou Stray – Vegan Farm. Dog adoption shelter construction begins." },
+  { year: "2023", event: "Official NGO registration: Zografou Strays – Vegan Farm Attica. Dog adoption shelter construction begins." },
   { year: "2024", event: "280+ successful adoptions. Animals rescued from wildfires and floods." },
 ];
 

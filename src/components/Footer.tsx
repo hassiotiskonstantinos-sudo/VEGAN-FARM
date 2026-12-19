@@ -13,8 +13,8 @@ export default function Footer() {
                 <PawPrint className="h-5 w-5 text-green-900" />
               </div>
               <div className="leading-tight">
-                <span className="font-bold text-white block text-sm">Zografou Stray</span>
-                <span className="text-green-300 text-xs block -mt-0.5">Vegan Farm</span>
+                <span className="font-bold text-white block text-sm">Αδεσποτάκια Ζωγράφου</span>
+                <span className="text-green-300 text-xs block -mt-0.5">Vegan Farm Αττικής</span>
               </div>
             </Link>
             <p className="text-green-300 text-sm leading-relaxed mb-4">
@@ -22,7 +22,7 @@ export default function Footer() {
             </p>
             <div className="flex gap-3">
               {[
-                { Icon: Facebook, href: "https://www.facebook.com/groups/759008432624505", label: "Facebook" },
+                { Icon: Facebook, href: "https://www.facebook.com/groups/442931472572496", label: "Facebook" },
                 { Icon: Instagram, href: "#", label: "Instagram" },
               ].map(({ Icon, href, label }) => (
                 <a
@@ -45,7 +45,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               {[
                 { href: "/about", label: "Σχετικά με εμάς" },
-                { href: "/campaigns", label: "Εκστρατείες" },
+                { href: "/actions", label: "Δράσεις" },
                 { href: "/projects", label: "Προγράμματά μας" },
                 { href: "/donate", label: "Κάνε δωρεά" },
                 { href: "/contact", label: "Επικοινωνία" },
@@ -103,7 +103,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-green-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-green-400">
-          <p>© 2026 Zografou Stray – Vegan Farm ΜΚΟ. Όλα τα δικαιώματα διατηρούνται.</p>
+          <p>© 2026 Αδεσποτάκια Ζωγράφου – Vegan Farm Αττικής ΜΚΟ. Όλα τα δικαιώματα διατηρούνται.</p>
           <div className="flex gap-4">
             <Link href="/privacy" className="hover:text-white transition-colors">Πολιτική Απορρήτου</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Όροι Χρήσης</Link>

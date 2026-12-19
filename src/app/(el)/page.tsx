@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Heart, PawPrint, Users, Home as HomeIcon, ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
+import ActionsCarousel from "@/components/ActionsCarousel";
 
 const stats = [
   { label: "Ζώα Περισυλλέχθηκαν", value: "1.200+", icon: PawPrint },
@@ -85,7 +86,7 @@ export default function Home() {
             και Φροντίδα
           </h1>
           <p className="text-lg sm:text-xl text-green-100 mb-8 leading-relaxed max-w-2xl mx-auto">
-            Η ΜΚΟ Zografou Stray – Vegan Farm περισυλλέγει και φροντίζει αδέσποτα ζώα
+            Η ΜΚΟ Αδεσποτάκια Ζωγράφου – Vegan Farm Αττικής περισυλλέγει και φροντίζει αδέσποτα ζώα
             στον Ζωγράφου Αθήνας. Υιοθεσίες, κτηνιατρική φροντίδα, και βιώσιμο αγρόκτημα
             για μια καλύτερη κοινότητα.
           </p>
@@ -93,12 +94,14 @@ export default function Home() {
             <Link href="/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-8 py-4 rounded-full text-lg text-center transition-colors">
               Κάνε Δωρεά
             </Link>
-            <Link href="/campaigns" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-full text-lg text-center transition-colors">
-              Δες τις Εκστρατείες
+            <Link href="/actions" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-8 py-4 rounded-full text-lg text-center transition-colors">
+              Δες τις Δράσεις
             </Link>
           </div>
         </div>
       </section>
+
+      <ActionsCarousel locale="el" />
 
       {/* Stats */}
       <section className="bg-green-50 py-12">
@@ -171,7 +174,7 @@ export default function Home() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Ενεργές Εκστρατείες</span>
+            <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Προγράμματα &amp; Εκστρατείες</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-2 mb-4">Στήριξε τις Δράσεις μας</h2>
             <p className="text-gray-500 max-w-xl mx-auto">
               Κάθε εκστρατεία έχει συγκεκριμένο στόχο και άμεσο αντίκτυπο στη ζωή αδέσποτων ζώων.
@@ -207,7 +210,7 @@ export default function Home() {
                       <div className="text-right text-xs text-gray-400 mt-1">{pct}% του στόχου</div>
                     </div>
                     <Link href={`/donate?campaign=${campaign.id}`} className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2.5 rounded-full text-sm text-center block transition-colors">
-                      Στήριξε αυτή την Εκστρατεία
+                      Στήριξε αυτό το Πρόγραμμα
                     </Link>
                   </div>
                 </div>
@@ -215,8 +218,8 @@ export default function Home() {
             })}
           </div>
           <div className="text-center mt-10">
-            <Link href="/campaigns" className="inline-flex items-center gap-2 border-2 border-green-600 text-green-700 hover:bg-green-600 hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
-              Όλες οι Εκστρατείες <ArrowRight className="h-4 w-4" />
+            <Link href="/projects" className="inline-flex items-center gap-2 border-2 border-green-600 text-green-700 hover:bg-green-600 hover:text-white font-semibold px-6 py-3 rounded-full transition-colors">
+              Όλα τα Προγράμματα <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>

@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import FacebookIcon from "@/components/FacebookIcon";
+import { FACEBOOK_GROUP } from "@/data/site";
 import { Mail, Phone, MapPin, Clock, Send, CheckCircle } from "lucide-react";
 
 const inquiryTypes = [
@@ -71,6 +73,15 @@ export default function ContactEnPage() {
                   );
                 })}
               </div>
+
+              <a
+                href={FACEBOOK_GROUP}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 w-full bg-[#1877F2] hover:bg-[#1465cf] text-white font-semibold px-6 py-3 rounded-full transition-colors"
+              >
+                <FacebookIcon className="h-5 w-5" /> Our Facebook group
+              </a>
 
               <div className="bg-blue-50 rounded-2xl p-5 border border-blue-100">
                 <h3 className="font-bold text-gray-900 mb-1">Bank Transfer</h3>

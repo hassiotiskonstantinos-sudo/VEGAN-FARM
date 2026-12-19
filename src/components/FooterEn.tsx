@@ -13,8 +13,8 @@ export default function FooterEn() {
                 <PawPrint className="h-5 w-5 text-green-900" />
               </div>
               <div className="leading-tight">
-                <span className="font-bold text-white block text-sm">Zografou Stray</span>
-                <span className="text-green-300 text-xs block -mt-0.5">Vegan Farm</span>
+                <span className="font-bold text-white block text-sm">Zografou Strays</span>
+                <span className="text-green-300 text-xs block -mt-0.5">Vegan Farm Attica</span>
               </div>
             </Link>
             <p className="text-green-300 text-sm leading-relaxed mb-4">
@@ -22,7 +22,7 @@ export default function FooterEn() {
             </p>
             <div className="flex gap-3">
               {[
-                { Icon: Facebook, href: "https://www.facebook.com/groups/759008432624505", label: "Facebook" },
+                { Icon: Facebook, href: "https://www.facebook.com/groups/442931472572496", label: "Facebook" },
                 { Icon: Instagram, href: "#", label: "Instagram" },
               ].map(({ Icon, href, label }) => (
                 <a
@@ -45,7 +45,7 @@ export default function FooterEn() {
             <ul className="space-y-2 text-sm">
               {[
                 { href: "/en/about", label: "About Us" },
-                { href: "/en/campaigns", label: "Campaigns" },
+                { href: "/en/actions", label: "Actions" },
                 { href: "/en/projects", label: "Our Programs" },
                 { href: "/en/donate", label: "Donate" },
                 { href: "/en/contact", label: "Contact" },
@@ -103,7 +103,7 @@ export default function FooterEn() {
         </div>
 
         <div className="border-t border-green-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-green-400">
-          <p>© 2026 Zografou Stray – Vegan Farm NGO. All rights reserved.</p>
+          <p>© 2026 Zografou Strays – Vegan Farm Attica NGO. All rights reserved.</p>
           <div className="flex gap-4">
             <Link href="/" className="hover:text-white transition-colors">🇬🇷 Ελληνικά</Link>
           </div>

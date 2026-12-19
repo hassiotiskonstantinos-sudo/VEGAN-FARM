@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Zografou Stray – Vegan Farm",
+  title: "Αδεσποτάκια Ζωγράφου – Vegan Farm Αττικής",
   description: "Animal rescue NGO based in Zografou, Athens.",
 };
 

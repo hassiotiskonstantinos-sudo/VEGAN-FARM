@@ -42,10 +42,10 @@ function SuccessContent({ searchParams }: { searchParams: Record<string, string>
               Κοινοποίησε στα Μέσα Κοινωνικής Δικτύωσης
             </button>
             <Link
-              href="/campaigns"
+              href="/projects"
               className="w-full flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-full text-sm transition-colors"
             >
-              Δες Περισσότερες Εκστρατείες <ArrowRight className="h-4 w-4" />
+              Δες τα Προγράμματά μας <ArrowRight className="h-4 w-4" />
             </Link>
             <Link href="/" className="block text-sm text-gray-400 hover:text-gray-600 transition-colors mt-2">
               Επιστροφή στην Αρχική
