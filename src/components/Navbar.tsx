@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, PawPrint } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import LogoMark from "@/components/LogoMark";
 import FacebookIcon from "@/components/FacebookIcon";
 import { FACEBOOK_GROUP } from "@/data/site";
 
@@ -23,12 +24,10 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-20 lg:h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 sm:gap-4">
-            <div className="bg-green-600 rounded-full p-2.5 sm:p-3">
-              <PawPrint className="h-7 w-7 sm:h-9 sm:w-9 text-white" />
-            </div>
+            <LogoMark className="h-14 sm:h-16 w-auto shrink-0" />
             <div className="leading-none">
-              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Αδεσποτάκια</span>
-              <span className="font-bold text-xl sm:text-2xl text-green-800 block">Ζωγράφου</span>
+              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">Αδεσποτάκια</span>
+              <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">Ζωγράφου</span>
               <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">Vegan Farm Αττικής</span>
             </div>
             <span className="text-sm font-semibold text-green-600 hidden xl:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>

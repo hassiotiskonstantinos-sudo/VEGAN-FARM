@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { PawPrint, Facebook, Instagram, Mail, Phone, MapPin } from "lucide-react";
+import LogoMark from "@/components/LogoMark";
+import { Facebook, Instagram, Mail, Phone, MapPin } from "lucide-react";
 
 export default function FooterEn() {
   return (
@@ -9,9 +10,7 @@ export default function FooterEn() {
           {/* Brand */}
           <div>
             <Link href="/en" className="flex items-center gap-2 mb-4">
-              <div className="bg-green-400 rounded-full p-1.5">
-                <PawPrint className="h-5 w-5 text-green-900" />
-              </div>
+              <LogoMark variant="light" className="h-10 w-auto shrink-0" />
               <div className="leading-tight">
                 <span className="font-bold text-white block text-sm">Zografou Strays</span>
                 <span className="text-green-300 text-xs block -mt-0.5">Vegan Farm Attica</span>
