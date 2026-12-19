@@ -45,7 +45,7 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative text-white overflow-hidden min-h-[336px] sm:min-h-[416px] flex items-center">
+      <section className="relative text-white overflow-hidden min-h-[370px] sm:min-h-[458px] flex items-center">
         {/* Background collage — 4 real rescued animals */}
         <div className="absolute inset-0 grid grid-cols-2 sm:grid-cols-4">
           {[
