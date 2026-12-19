@@ -2,16 +2,27 @@
 
 import { useState } from "react";
 import { CheckCircle } from "lucide-react";
+import { submitForm } from "@/lib/forms";
 
 export default function NewsletterForm() {
   const [email, setEmail] = useState("");
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email) return;
-    // TODO: wire up to your email service (Mailchimp, ConvertKit, etc.)
-    setSubmitted(true);
+    setSending(true);
+    setError(false);
+    try {
+      await submitForm({ form_type: "newsletter", _subject: "Νέα εγγραφή στο newsletter", email });
+      setSubmitted(true);
+    } catch {
+      setError(true);
+    } finally {
+      setSending(false);
+    }
   };
 
   if (submitted) {
@@ -24,7 +35,8 @@ export default function NewsletterForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+    <div className="max-w-md mx-auto">
+    <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
       <input
         type="email"
         required
@@ -35,10 +47,13 @@ export default function NewsletterForm() {
       />
       <button
         type="submit"
-        className="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors whitespace-nowrap"
+        disabled={sending}
+        className="bg-green-600 hover:bg-green-700 disabled:opacity-60 text-white font-semibold px-6 py-3 rounded-full text-sm transition-colors whitespace-nowrap"
       >
         Εγγραφή
       </button>
     </form>
+    {error && <p className="text-sm text-red-600 text-center mt-2">Η εγγραφή απέτυχε. Δοκίμασε ξανά αργότερα.</p>}
+    </div>
   );
 }

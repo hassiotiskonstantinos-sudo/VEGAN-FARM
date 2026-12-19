@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { submitForm } from "@/lib/forms";
 import FacebookIcon from "@/components/FacebookIcon";
 import { FACEBOOK_GROUP } from "@/data/site";
 import { Mail, Phone, Send, CheckCircle } from "lucide-react";
@@ -16,11 +17,30 @@ const inquiryTypes = [
 
 export default function ContactEnPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "", type: "general" });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSending(true);
+    setError(false);
+    try {
+      await submitForm({
+        form_type: "contact",
+        _subject: `[${form.type}] ${form.subject || "Message from the contact form"}`,
+        name: form.name,
+        email: form.email,
+        type: form.type,
+        subject: form.subject,
+        message: form.message,
+      });
+      setSubmitted(true);
+    } catch {
+      setError(true);
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -199,9 +219,15 @@ export default function ContactEnPage() {
                       />
                     </div>
 
+                    {error && (
+                      <p className="text-sm text-red-600 text-center">
+                        Sending failed. Please try again or email us at info.veganfarm@yahoo.com.
+                      </p>
+                    )}
                     <button
                       type="submit"
-                      className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3.5 rounded-full text-sm flex items-center justify-center gap-2 transition-colors"
+                      disabled={sending}
+                      className="w-full bg-green-600 hover:bg-green-700 disabled:opacity-60 text-white font-semibold py-3.5 rounded-full text-sm flex items-center justify-center gap-2 transition-colors"
                     >
                       Send Message <Send className="h-4 w-4" />
                     </button>
