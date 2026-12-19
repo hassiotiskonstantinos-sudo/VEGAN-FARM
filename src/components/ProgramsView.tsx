@@ -33,7 +33,7 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      <section className="relative text-white py-12 overflow-hidden">
+      <section className="relative text-white py-10 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/sheep-farm.jpeg" alt="" fill className="object-cover" priority />
           <div className="absolute inset-0 bg-green-950/70" />

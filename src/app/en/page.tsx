@@ -1,7 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle } from "lucide-react";
 import ActionsCarousel from "@/components/ActionsCarousel";
+import SupportBanner from "@/components/SupportBanner";
+import OurWorkVideo from "@/components/OurWorkVideo";
 
 const campaigns = [
   {
@@ -39,7 +41,7 @@ export default function HomeEn() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative text-white overflow-hidden min-h-[420px] sm:min-h-[520px] flex items-center">
+      <section className="relative text-white overflow-hidden min-h-[336px] sm:min-h-[416px] flex items-center">
         <div className="absolute inset-0 grid grid-cols-2 sm:grid-cols-4">
           {[
             { src: "/images/pigs-farm.jpeg", alt: "Rescued pigs from illegal farm" },
@@ -53,7 +55,7 @@ export default function HomeEn() {
           ))}
         </div>
         <div className="absolute inset-0 bg-green-950/70" />
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 text-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-11 text-center">
           <span className="inline-block bg-green-500/30 border border-green-400/40 text-green-100 text-xs font-semibold px-3 py-1 rounded-full mb-6 uppercase tracking-wide">
             NGO · Zografou, Athens
           </span>
@@ -167,46 +169,9 @@ export default function HomeEn() {
         </div>
       </section>
 
-      {/* Photo Grid */}
-      <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-6">
-            <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Our Daily Work</span>
-            <h2 className="text-3xl font-bold text-gray-900 mt-2">Moments from the Field</h2>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {[
-              { src: "/images/vegan-farm-collage.jpeg", alt: "Vegan Farm — our team" },
-              { src: "/images/founder-with-lamb.jpeg", alt: "Founder with rescued lamb" },
-              { src: "/images/sheep-farm.jpeg", alt: "Rescued sheep at the farm" },
-              { src: "/images/goats-shelter.jpeg", alt: "Rescued goats in the shelter" },
-              { src: "/images/pigs-farm.jpeg", alt: "Rescued pigs at the farm" },
-              { src: "/images/cat-garden.jpeg", alt: "Rescued cat" },
-              { src: "/images/goat-handfed.jpeg", alt: "Hand-feeding a rescued goat" },
-              { src: "/images/baby-goat.jpeg", alt: "Baby goat rescued" },
-            ].map((img, i) => (
-              <div key={i} className="relative h-40 rounded-xl overflow-hidden">
-                <Image src={img.src} alt={img.alt} fill className="object-cover hover:scale-105 transition-transform duration-300" />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <OurWorkVideo locale="en" />
 
-      {/* CTA */}
-      <section className="py-12 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Make a Difference Today</h2>
-          <p className="text-green-100 text-lg mb-8 max-w-2xl mx-auto">
-            Every amount matters. Support the care, rescue and housing of our animals.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/en/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">Donate</Link>
-            <Link href="/en/projects" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">See Our Programs</Link>
-          </div>
-        </div>
-      </section>
+      <SupportBanner locale="en" />
     </div>
   );
 }

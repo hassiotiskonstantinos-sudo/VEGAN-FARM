@@ -17,7 +17,7 @@ const milestones = [
 export default function AboutPage() {
   return (
     <div>
-      <section className="relative text-white py-12 overflow-hidden">
+      <section className="relative text-white py-10 overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/images/vegan-farm-collage.jpeg"

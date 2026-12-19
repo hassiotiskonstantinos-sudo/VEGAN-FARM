@@ -17,7 +17,7 @@ const milestones = [
 export default function AboutEnPage() {
   return (
     <div>
-      <section className="relative text-white py-12 overflow-hidden">
+      <section className="relative text-white py-10 overflow-hidden">
         <div className="absolute inset-0">
           <Image src="/images/vegan-farm-collage.jpeg" alt="Vegan Farm — our team and animals" fill className="object-cover" />
           <div className="absolute inset-0 bg-green-950/70" />

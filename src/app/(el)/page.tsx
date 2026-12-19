@@ -1,8 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, CheckCircle, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle } from "lucide-react";
 import NewsletterForm from "@/components/NewsletterForm";
 import ActionsCarousel from "@/components/ActionsCarousel";
+import SupportBanner from "@/components/SupportBanner";
+import OurWorkVideo from "@/components/OurWorkVideo";
 
 const campaigns = [
   {
@@ -40,7 +42,7 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative text-white overflow-hidden min-h-[420px] sm:min-h-[520px] flex items-center">
+      <section className="relative text-white overflow-hidden min-h-[336px] sm:min-h-[416px] flex items-center">
         {/* Background collage — 4 real rescued animals */}
         <div className="absolute inset-0 grid grid-cols-2 sm:grid-cols-4">
           {[
@@ -59,7 +61,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-green-950/70" />
 
         {/* Text overlay */}
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 text-center">
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-11 text-center">
           <span className="inline-block bg-green-500/30 border border-green-400/40 text-green-100 text-xs font-semibold px-3 py-1 rounded-full mb-6 uppercase tracking-wide">
             ΜΚΟ · Ζωγράφου, Αθήνα
           </span>
@@ -175,46 +177,9 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Photo Grid */}
-      <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-6">
-            <span className="text-green-600 font-semibold text-sm uppercase tracking-wide">Η Καθημερινότητά μας</span>
-            <h2 className="text-3xl font-bold text-gray-900 mt-2">Στιγμές από το Έργο μας</h2>
-          </div>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {[
-              { src: "/images/vegan-farm-collage.jpeg", alt: "Vegan Farm — η ομάδα μας" },
-              { src: "/images/founder-with-lamb.jpeg", alt: "Ιδρύτρια με αρνάκι" },
-              { src: "/images/sheep-farm.jpeg", alt: "Πρόβατα στο αγρόκτημα" },
-              { src: "/images/goats-shelter.jpeg", alt: "Κατσίκες στο στάβλο" },
-              { src: "/images/pigs-farm.jpeg", alt: "Χοιρινά στο αγρόκτημα" },
-              { src: "/images/cat-garden.jpeg", alt: "Γάτα στον κήπο" },
-              { src: "/images/goat-handfed.jpeg", alt: "Κατσίκα χειροτροφία" },
-              { src: "/images/baby-goat.jpeg", alt: "Μικρό κατσικάκι" },
-            ].map((img, i) => (
-              <div key={i} className="relative h-40 rounded-xl overflow-hidden">
-                <Image src={img.src} alt={img.alt} fill className="object-cover hover:scale-105 transition-transform duration-300" />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <OurWorkVideo locale="el" />
 
-      {/* CTA */}
-      <section className="py-12 bg-gradient-to-r from-green-700 to-emerald-600 text-white">
-        <div className="max-w-4xl mx-auto px-4 text-center">
-          <TrendingUp className="h-12 w-12 mx-auto mb-4 text-green-300" />
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">Κάνε τη Διαφορά Σήμερα</h2>
-          <p className="text-green-100 text-lg mb-8 max-w-2xl mx-auto">
-            Κάθε ποσό μετράει. Στήριξε τη φροντίδα, τη διάσωση και τη στέγαση των ζώων μας.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/donate" className="bg-white text-green-700 hover:bg-green-50 font-bold px-10 py-4 rounded-full text-lg transition-colors">Κάνε Δωρεά</Link>
-            <Link href="/projects" className="border-2 border-white text-white hover:bg-white/10 font-semibold px-10 py-4 rounded-full text-lg transition-colors">Δες τα Προγράμματα</Link>
-          </div>
-        </div>
-      </section>
+      <SupportBanner locale="el" />
 
       {/* Newsletter */}
       <section className="py-10 bg-green-50 border-t border-green-100">
