@@ -29,7 +29,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 sm:gap-4">
             {isFarm ? <FarmLogoMark className="h-12 sm:h-14 w-auto shrink-0" /> : <LogoMark className="h-14 sm:h-16 w-auto shrink-0" />}
-            <div className={`leading-none whitespace-nowrap ${isFarm ? "[&>span:nth-child(-n+2)]:!text-orange-600 [&>span:nth-child(3)]:!text-green-700" : ""}`}>
+            <div className={`leading-none whitespace-nowrap ${isFarm ? "[&>span:nth-child(-n+2)]:!text-green-800 [&>span:nth-child(3)]:!text-orange-400" : ""}`}>
               <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "Φάρμα των Ζώων" : "Αδεσποτάκια"}</span>
               <span className="font-extrabold text-xl sm:text-2xl text-green-900 block">{isFarm ? "" : "Ζωγράφου"}</span>
               <span className="text-xs sm:text-sm text-green-600 font-semibold block mt-1">{isFarm ? "Vegan Farm" : "Vegan Farm Αττικής"}</span>

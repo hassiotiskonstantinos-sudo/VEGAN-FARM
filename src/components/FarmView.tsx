@@ -69,17 +69,17 @@ const COPY = {
 export default function FarmView({ locale }: { locale: "el" | "en" }) {
   const t = COPY[locale];
   return (
-    <div className="bg-orange-50/40">
+    <div className="bg-gray-100">
       {/* Hero */}
-      <section className="bg-gradient-to-br from-orange-500 via-orange-500 to-amber-400 text-white">
+      <section className="bg-gradient-to-br from-green-800 via-green-700 to-green-600 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 grid lg:grid-cols-2 gap-8 items-center">
           <div>
             <FarmLogoMark className="h-16 w-auto bg-white rounded-2xl p-2 mb-5" />
             <span className="inline-block bg-white/20 px-4 py-1 rounded-full text-sm font-semibold tracking-wide">{t.badge}</span>
             <h1 className="text-5xl sm:text-6xl font-extrabold mt-4">{t.title}</h1>
-            <p className="mt-4 text-lg sm:text-xl text-orange-50 max-w-xl">{t.sub}</p>
+            <p className="mt-4 text-lg sm:text-xl text-green-50 max-w-xl">{t.sub}</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href={t.donateHref} className="bg-white text-orange-600 hover:bg-orange-50 font-bold px-6 py-3 rounded-full inline-flex items-center gap-2">
+              <Link href={t.donateHref} className="bg-pink-500 text-white hover:bg-pink-600 font-bold px-6 py-3 rounded-full inline-flex items-center gap-2">
                 <Heart className="h-5 w-5" /> {t.cta}
               </Link>
               <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="border-2 border-white/80 hover:bg-white/10 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
@@ -96,7 +96,7 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
       {/* Intro */}
       <section className="py-10">
         <div className="max-w-3xl mx-auto px-4 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold text-orange-600">{t.introH}</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-green-800">{t.introH}</h2>
           <p className="mt-4 text-lg text-gray-700 leading-relaxed">{t.introP}</p>
         </div>
       </section>
@@ -104,15 +104,15 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
       {/* Animals */}
       <section className="pb-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-green-600 pl-3">{t.animalsH}</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-orange-300 pl-3">{t.animalsH}</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {t.animals.map((a) => (
-              <div key={a.t} className="bg-white rounded-3xl overflow-hidden shadow-sm border border-orange-100">
+              <div key={a.t} className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-200">
                 <div className="relative aspect-[4/3]">
                   <Image src={`/images/${a.img}`} alt={a.t} fill sizes="(min-width:1024px) 300px, 100vw" className="object-cover" />
                 </div>
                 <div className="p-4">
-                  <h3 className="font-bold text-lg text-orange-600">{a.t}</h3>
+                  <h3 className="font-bold text-lg text-green-700">{a.t}</h3>
                   <p className="text-gray-600 text-sm mt-1">{a.d}</p>
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
       {/* Gallery */}
       <section className="pb-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-green-600 pl-3">{t.galleryH}</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-orange-300 pl-3">{t.galleryH}</h2>
           <FarmGallery photos={FARM_PHOTOS} alt={t.galleryAlt} />
         </div>
       </section>
@@ -132,8 +132,8 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
       {/* Video / media */}
       <section className="pb-10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-green-600 pl-3">{t.videoH}</h2>
-          <a href={FARM_ARTICLE} target="_blank" rel="noopener noreferrer" className="group grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-sm border border-orange-100 hover:shadow-lg transition-shadow">
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6 border-l-4 border-orange-300 pl-3">{t.videoH}</h2>
+          <a href={FARM_ARTICLE} target="_blank" rel="noopener noreferrer" className="group grid md:grid-cols-2 bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-200 hover:shadow-lg transition-shadow">
             <div className="relative aspect-video md:aspect-auto md:min-h-[260px]">
               <Image src="/video/our-work-poster.jpg" alt="" fill sizes="(min-width:768px) 560px, 100vw" className="object-cover" />
               <span className="absolute inset-0 flex items-center justify-center bg-black/25 group-hover:bg-black/35 transition-colors">
@@ -141,10 +141,10 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
               </span>
             </div>
             <div className="p-6 sm:p-8 flex flex-col justify-center">
-              <span className="text-orange-500 font-semibold text-sm uppercase tracking-wide">Popaganda</span>
+              <span className="text-orange-400 font-semibold text-sm uppercase tracking-wide">Popaganda</span>
               <h3 className="text-2xl font-bold text-gray-900 mt-2">{t.videoT}</h3>
               <p className="text-gray-600 mt-3">{t.videoP}</p>
-              <span className="mt-5 inline-flex items-center gap-2 text-orange-600 font-semibold">{t.videoBtn} <ExternalLink className="h-4 w-4" /></span>
+              <span className="mt-5 inline-flex items-center gap-2 text-pink-600 font-semibold">{t.videoBtn} <ExternalLink className="h-4 w-4" /></span>
             </div>
           </a>
         </div>
@@ -158,7 +158,7 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
             <p className="text-green-100 mt-2">{t.socialP}</p>
           </div>
           <div className="flex flex-wrap gap-3 md:justify-end">
-            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="bg-orange-500 hover:bg-orange-600 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
+            <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="bg-pink-500 hover:bg-pink-600 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
               <InstagramIcon className="h-5 w-5" /> @veganfarm.gr
             </a>
             <a href={FACEBOOK_GROUP} target="_blank" rel="noopener noreferrer" className="bg-white text-[#1877F2] hover:bg-green-50 px-5 py-3 rounded-full font-semibold inline-flex items-center gap-2">
@@ -171,10 +171,10 @@ export default function FarmView({ locale }: { locale: "el" | "en" }) {
       {/* CTA */}
       <section className="pb-12">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-orange-500 text-white rounded-3xl p-8 text-center">
+          <div className="bg-orange-100 text-green-900 rounded-3xl p-8 text-center border border-orange-200">
             <h2 className="text-2xl sm:text-3xl font-bold">{t.ctaH}</h2>
-            <p className="mt-2 text-orange-50">{t.ctaP}</p>
-            <Link href={t.donateHref} className="mt-5 inline-block bg-white text-orange-600 font-bold px-8 py-3 rounded-full hover:bg-orange-50">{t.donate}</Link>
+            <p className="mt-2 text-green-800">{t.ctaP}</p>
+            <Link href={t.donateHref} className="mt-5 inline-block bg-pink-500 text-white font-bold px-8 py-3 rounded-full hover:bg-pink-600">{t.donate}</Link>
           </div>
         </div>
       </section>
