@@ -90,31 +90,6 @@ export default function ActionsView({ locale }: { locale: "el" | "en" }) {
         </div>
       </section>
 
-      <section className="py-10">
-        <div className="max-w-2xl mx-auto px-4 text-center">
-          <span className="text-orange-500 font-semibold text-sm uppercase tracking-wide">{locale === "el" ? "Επερχόμενο" : "Upcoming"}</span>
-          <h2 className="text-2xl font-bold text-gray-900 mt-1 mb-2">Vegan Life Christmas Bazaar</h2>
-          <p className="text-gray-600 mb-6">
-            {locale === "el"
-              ? "Κυριακή 20/12 από τις 14:00 θα είμαστε κι εμείς στο Vegan Life Christmas Bazaar, Έλλης 8, Καλλιθέα."
-              : "Sunday 20/12 from 14:00 we will be at the Vegan Life Christmas Bazaar, Ellis 8, Kallithea."}
-          </p>
-          <div className="flex justify-center">
-            <iframe
-              src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02dk2qtvnhYA2jhvpEMWYLCMc9iCh3EE8A53SDM6BRdjfoKgqfMmKUQCwqREWUXqzwl%26id%3D100078319188313&show_text=true&width=500"
-              title="Facebook post"
-              width="500"
-              height="700"
-              style={{ border: "none", overflow: "hidden", maxWidth: "100%" }}
-              scrolling="no"
-              loading="lazy"
-              allowFullScreen
-              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-            />
-          </div>
-        </div>
-      </section>
-
       <section className="py-10 bg-green-50 border-t border-green-100">
         <div className="max-w-2xl mx-auto px-4 text-center">
           <h2 className="text-2xl font-bold text-gray-900 mb-3">{t.fbTitle}</h2>
