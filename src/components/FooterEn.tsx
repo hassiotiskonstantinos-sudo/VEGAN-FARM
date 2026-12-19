@@ -45,6 +45,7 @@ export default function FooterEn() {
               {[
                 { href: "/en/about", label: "About Us" },
                 { href: "/en/actions", label: "Actions" },
+                { href: "/en/farm", label: "Animal Farm" },
                 { href: "/en/projects", label: "Our Programs" },
                 { href: "/en/donate", label: "Donate" },
                 { href: "/en/contact", label: "Contact" },

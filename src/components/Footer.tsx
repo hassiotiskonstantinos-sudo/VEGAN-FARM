@@ -45,6 +45,7 @@ export default function Footer() {
               {[
                 { href: "/about", label: "Σχετικά με εμάς" },
                 { href: "/actions", label: "Δράσεις" },
+                { href: "/farm", label: "Φάρμα των Ζώων" },
                 { href: "/projects", label: "Προγράμματά μας" },
                 { href: "/donate", label: "Κάνε δωρεά" },
                 { href: "/contact", label: "Επικοινωνία" },
