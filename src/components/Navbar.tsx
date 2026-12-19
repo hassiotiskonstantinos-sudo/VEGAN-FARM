@@ -43,7 +43,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`whitespace-nowrap font-medium text-[15px] xl:text-lg transition-colors ${link.href === "/actions" ? "text-orange-500 hover:text-orange-600 font-semibold" : "text-gray-700 hover:text-green-700"}`}
+                className={`whitespace-nowrap font-medium text-[15px] xl:text-lg transition-colors ${link.href === "/actions" ? "text-orange-500 hover:text-orange-600 font-semibold" : link.href === "/farm" ? "text-pink-500 hover:text-pink-600 font-semibold" : "text-gray-700 hover:text-green-700"}`}
               >
                 {link.label}
               </Link>
@@ -74,7 +74,7 @@ export default function Navbar() {
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`font-medium text-lg px-2 py-1.5 ${link.href === "/actions" ? "text-orange-500 font-semibold" : "text-gray-700 hover:text-green-700"}`}
+                  className={`font-medium text-lg px-2 py-1.5 ${link.href === "/actions" ? "text-orange-500 font-semibold" : link.href === "/farm" ? "text-pink-500 font-semibold" : "text-gray-700 hover:text-green-700"}`}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
