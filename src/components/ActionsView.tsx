@@ -10,7 +10,7 @@ const COPY = {
     badge: "Δράσεις",
     h1: "Οι Δράσεις μας",
     sub: "Εκδηλώσεις, μπαζάρ και διασώσεις: δείτε τι κάνουμε και πώς μπορείτε να συμμετέχετε.",
-    groups: { upcoming: "Επερχόμενες", ongoing: "Συνεχιζόμενες", past: "Προηγούμενες" },
+    groups: { current: "Επερχόμενες & Συνεχιζόμενες", past: "Προηγούμενες" },
     fbTitle: "Όλα τα νέα στο Facebook",
     fbText: "Ακολουθήστε την ομάδα μας για φωτογραφίες, ανακοινώσεις και νέες δράσεις.",
     fbBtn: "Η ομάδα μας στο Facebook",
@@ -21,7 +21,7 @@ const COPY = {
     badge: "Actions",
     h1: "Our Actions",
     sub: "Events, bazaars and rescues: see what we do and how you can take part.",
-    groups: { upcoming: "Upcoming", ongoing: "Ongoing", past: "Past" },
+    groups: { current: "Upcoming & Ongoing", past: "Past" },
     fbTitle: "All the news on Facebook",
     fbText: "Follow our group for photos, announcements and new actions.",
     fbBtn: "Our Facebook group",
@@ -30,7 +30,10 @@ const COPY = {
   },
 };
 
-const ORDER: ActionStatus[] = ["upcoming", "ongoing", "past"];
+const GROUPS: { key: "current" | "past"; statuses: ActionStatus[]; cols: string; imgH: string }[] = [
+  { key: "current", statuses: ["upcoming", "ongoing"], cols: "grid-cols-1 md:grid-cols-2", imgH: "h-80 sm:h-96" },
+  { key: "past", statuses: ["past"], cols: "grid-cols-1 md:grid-cols-2 lg:grid-cols-3", imgH: "h-72" },
+];
 
 export default function ActionsView({ locale }: { locale: "el" | "en" }) {
   const t = COPY[locale];
@@ -52,18 +55,18 @@ export default function ActionsView({ locale }: { locale: "el" | "en" }) {
 
       <section className="py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-          {ORDER.map((status) => {
-            const items = actions.filter((a) => a.status === status);
+          {GROUPS.map(({ key, statuses, cols, imgH }) => {
+            const items = actions.filter((a) => statuses.includes(a.status));
             if (items.length === 0) return null;
             return (
-              <div key={status}>
-                <h2 className="text-2xl font-bold text-gray-900 mb-6">{t.groups[status]}</h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div key={key}>
+                <h2 className="text-2xl font-bold text-gray-900 mb-6">{t.groups[key]}</h2>
+                <div className={`grid ${cols} gap-8`}>
                   {items.map((a) => {
                     const text = a[locale];
                     return (
                       <article key={a.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col">
-                        <div className="relative h-72 bg-green-950">
+                        <div className={`relative ${imgH} bg-green-950`}>
                           <Image src={a.image} alt="" fill className="object-cover blur-xl scale-110 opacity-50" />
                           <Image src={a.image} alt={text.title} fill className="object-contain" />
                         </div>
