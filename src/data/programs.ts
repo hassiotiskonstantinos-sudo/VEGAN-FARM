@@ -13,9 +13,6 @@ export type Program = {
   image: string;
   campaignId?: number;
   urgent?: boolean;
-  goal?: number;
-  raised?: number;
-  donors?: number;
   el: Text;
   en: Text;
 };
@@ -31,7 +28,7 @@ export const programs: Program[] = [
       impact: ["320+ animals rescued", "280+ successful adoptions", "100% sterilised before adoption", "Network of 50+ foster carers"] },
   },
   {
-    id: 2, year: "2021", image: "/images/cat-orange-cone.jpg", campaignId: 1, urgent: true, goal: 8000, raised: 5200, donors: 98,
+    id: 2, year: "2021", image: "/images/cat-orange-cone.jpg", campaignId: 1, urgent: true,
     el: { title: "Κτηνιατρικό Κέντρο & Ταμείο Αδέσποτων", location: "Ζωγράφου, Αθήνα", status: "Ενεργό", category: "Κτηνιατρική",
       description: "Στειρώσεις, εμβολιασμοί και επείγουσες χειρουργικές επεμβάσεις για αδέσποτα ζώα, με συνεργασία εθελοντών κτηνιάτρων. Κάθε ζώο που περισυλλέγουμε χρειάζεται κτηνιατρική φροντίδα πριν βρει σπίτι.",
       impact: ["500+ στειρώσεις", "1.200+ εμβολιασμοί", "80+ χειρουργικές επεμβάσεις", "12 εθελοντές κτηνίατροι"] },
@@ -40,7 +37,7 @@ export const programs: Program[] = [
       impact: ["500+ sterilisations", "1,200+ vaccinations", "80+ surgical procedures", "12 volunteer vets"] },
   },
   {
-    id: 3, year: "2022", image: "/images/sheep-rescued.jpg", campaignId: 2, goal: 15000, raised: 9400, donors: 143,
+    id: 3, year: "2022", image: "/images/sheep-rescued.jpg", campaignId: 2,
     el: { title: "Vegan Αγρόκτημα Κοινότητας", location: "Περίχωρα Ζωγράφου", status: "Ενεργό", category: "Αγρόκτημα",
       description: "Βιώσιμο αγρόκτημα χωρίς εκμετάλλευση ζώων. Παραγωγή φρέσκων λαχανικών για τη γειτονιά, εκπαίδευση παιδιών και ενηλίκων στη vegan καλλιέργεια.",
       impact: ["2 στρέμματα καλλιέργειας", "300 κιλά λαχανικά/μήνα", "120 παιδιά εκπαιδεύτηκαν", "40 οικογένειες ωφελούνται"] },
@@ -49,7 +46,7 @@ export const programs: Program[] = [
       impact: ["2 acres under cultivation", "300 kg of vegetables/month", "120 children educated", "40 families benefitting"] },
   },
   {
-    id: 4, year: "2023", image: "/images/cat-tabby.jpg", campaignId: 4, goal: 5000, raised: 1800, donors: 34,
+    id: 4, year: "2023", image: "/images/cat-tabby.jpg", campaignId: 4,
     el: { title: "Εκπαιδευτικό Πρόγραμμα Σχολείων", location: "Σχολεία Ζωγράφου", status: "Ενεργό", category: "Εκπαίδευση",
       description: "Εκπαιδευτικές επισκέψεις σε σχολεία για τη φροντίδα ζώων, τη vegan διατροφή και την κλιματική κρίση. Εργαστήρια με ζωντανά παραδείγματα.",
       impact: ["8 σχολεία συμμετέχουν", "2.000+ μαθητές", "15 εκπαιδευτικά εργαστήρια", "4 εκπαιδευτικοί επιμορφώθηκαν"] },
@@ -58,7 +55,7 @@ export const programs: Program[] = [
       impact: ["8 schools participating", "2,000+ students", "15 educational workshops", "4 teachers trained"] },
   },
   {
-    id: 5, year: "2020", image: "/images/cat-garden.jpeg", campaignId: 5, urgent: true, goal: 3000, raised: 2700, donors: 201,
+    id: 5, year: "2020", image: "/images/cat-garden.jpeg", campaignId: 5, urgent: true,
     el: { title: "Τροφοδοσία Αδέσποτων & Χειμερινή Εκστρατεία", location: "Ζωγράφου & Γύρω Περιοχές", status: "Ενεργό", category: "Τροφοδοσία",
       description: "Οργανωμένη τροφοδοσία αδέσποτων ζώων όλο τον χρόνο, με έμφαση στον χειμώνα. Σταθμοί νερού και ζεστού φαγητού σε 30+ σημεία.",
       impact: ["200+ ζώα τρέφονται καθημερινά", "30 σταθμοί τροφοδοσίας", "365 ημέρες τον χρόνο", "50+ εθελοντές τροφοδότες"] },
@@ -67,7 +64,7 @@ export const programs: Program[] = [
       impact: ["200+ animals fed daily", "30 feeding stations", "365 days a year", "50+ volunteer feeders"] },
   },
   {
-    id: 6, year: "2021", image: "/images/kittens-carrier.jpg", campaignId: 3, goal: 12000, raised: 4800, donors: 67,
+    id: 6, year: "2021", image: "/images/kittens-carrier.jpg", campaignId: 3,
     el: { title: "Καταφύγιο Γάτων & Ανάνηψη Τραυματιών", location: "Ζωγράφου, Αθήνα", status: "Ενεργό", category: "Καταφύγιο",
       description: "Ζεστός και ασφαλής χώρος για τραυματισμένα ή άρρωστα αδέσποτα και για γάτες του δρόμου, μέχρι να βρουν οικογένεια. Εξοπλισμένος με κλωβούς, θερμαντικές συσκευές και ιατρικό εξοπλισμό.",
       impact: ["150+ ζώα φιλοξενήθηκαν", "95% ποσοστό επιβίωσης", "24/7 φύλαξη εθελοντών", "Πλήρης ιατρικός εξοπλισμός"] },
@@ -76,7 +73,7 @@ export const programs: Program[] = [
       impact: ["150+ animals housed", "95% survival rate", "24/7 volunteer care", "Full medical equipment"] },
   },
   {
-    id: 7, year: "2024", image: "/images/dog-happy.jpg", campaignId: 7, urgent: true, goal: 5000, raised: 0, donors: 0,
+    id: 7, year: "2024", image: "/images/dog-happy.jpg", campaignId: 7, urgent: true,
     el: { title: "Υποδομή Φιλοξενίας Σκύλων για Υιοθεσία", location: "Ζωγράφου, Αθήνα", status: "Σε Εξέλιξη", category: "Υποδομή",
       description: "Κατασκευή κλωβών, στεγάστρων και χώρων άσκησης ώστε να φιλοξενούνται με αξιοπρέπεια οι σκύλοι που αναμένουν υιοθεσία. Έχουμε συγκεντρώσει €10.000 — χρειαζόμαστε ακόμα €5.000 για την ολοκλήρωση.",
       impact: ["Χωρητικότητα 30+ σκύλων", "Ασφαλείς ατομικοί χώροι", "Χώρος κοινωνικοποίησης", "Στόχος: ολοκλήρωση 2025"] },
@@ -85,7 +82,7 @@ export const programs: Program[] = [
       impact: ["Capacity for 30+ dogs", "Safe individual spaces", "Socialisation area", "Target: completion 2025"] },
   },
   {
-    id: 8, year: "2022", image: "/images/pigs-farm.jpeg", campaignId: 8, urgent: true, goal: 10000, raised: 2400, donors: 38,
+    id: 8, year: "2022", image: "/images/pigs-farm.jpeg", campaignId: 8, urgent: true,
     el: { title: "Διάσωση Παραγωγικών Ζώων — Φωτιές & Πλημμύρες", location: "Αττική & Γύρω Περιοχές", status: "Ενεργό", category: "Διάσωση",
       description: "Περισυλλογή και αποκατάσταση ζώων πρώην παραγωγής (χοίροι, κατσίκες, αρνιά, πουλερικά) από φωτιές, πλημμύρες, κακοποίηση και παράνομα εκτροφεία. Τους δίνουμε ζωή με αξιοπρέπεια.",
       impact: ["40+ παραγωγικά ζώα διασώθηκαν", "Συνεργασία με πυροσβεστική", "Κτηνιατρική αποκατάσταση", "Μόνιμο άσυλο για ζώα αδύνατο να υιοθετηθούν"] },
@@ -94,7 +91,7 @@ export const programs: Program[] = [
       impact: ["40+ farm animals rescued", "Collaboration with fire services", "Veterinary rehabilitation", "Permanent sanctuary for unadoptable animals"] },
   },
   {
-    id: 9, year: "2023", image: "/images/goats-shelter.jpeg", campaignId: 9, goal: 9500, raised: 2000, donors: 38,
+    id: 9, year: "2023", image: "/images/goats-shelter.jpeg", campaignId: 9,
     el: { title: "Άσυλο Κουνελιών, Χήνων & Χοιρινών", location: "Αγρόκτημα Ζωγράφου", status: "Ενεργό", category: "Διάσωση",
       description: "Ειδικά διαμορφωμένοι χώροι για κουνέλια διασωσμένα από κακοποίηση, χήνες από πυρκαγιές και χοιρινά από παράνομα εκτροφεία. Χρειαζόμαστε πλατφόρμες, κρυψώνες και ιατρικό εξοπλισμό.",
       impact: ["25+ κουνέλια φιλοξενούνται", "8 χήνες από πυρκαγιές", "4 χοιρινά σε μόνιμο άσυλο", "Χώροι βελτίωσης σε εξέλιξη"] },
@@ -103,7 +100,7 @@ export const programs: Program[] = [
       impact: ["25+ rabbits sheltered", "8 geese from wildfires", "4 pigs in permanent sanctuary", "Facility improvements ongoing"] },
   },
   {
-    id: 10, year: "2024", image: "/images/cat-bw-cone.jpg", campaignId: 6, goal: 2500, raised: 1100, donors: 45,
+    id: 10, year: "2024", image: "/images/cat-bw-cone.jpg", campaignId: 6,
     el: { title: "Αμαξίδια για Παράλυτα Ζώα", location: "Ζωγράφου, Αθήνα", status: "Σε Εξέλιξη", category: "Εξοπλισμός",
       description: "Αγορά ορθοπεδικών αμαξιδίων για σκύλους με κινητικά προβλήματα που περισυλλέξαμε από ατυχήματα.",
       impact: ["Αμαξίδια ανά ανάγκη", "Φυσιοθεραπεία", "Δεύτερη ευκαιρία για υιοθεσία"] },

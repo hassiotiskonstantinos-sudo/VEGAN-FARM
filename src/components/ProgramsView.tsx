@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, MapPin, Calendar, CheckCircle, Target } from "lucide-react";
+import { ArrowRight, MapPin, Calendar, CheckCircle } from "lucide-react";
 import { programs } from "@/data/programs";
 
 const COPY = {
@@ -11,16 +11,16 @@ const COPY = {
     all: "Όλα", badge: "Προγράμματα & Εκστρατείες", h1: "Τα Προγράμματά μας",
     sub: "Πραγματικά προγράμματα, πραγματικά αποτελέσματα. Δείτε τι κάνουμε κάθε μέρα και στηρίξτε όποιο πρόγραμμα έχει ανάγκη.",
     empty: "Δεν υπάρχουν προγράμματα σε αυτή την κατηγορία.", since: "Από", results: "Αποτελέσματα",
-    raised: "συγκεντρώθηκαν", of: "από", goal: "του στόχου", donors: "δωρητές", urgent: "ΕΠΕΙΓΟΝ", active: "Ενεργό",
-    support: "Στήριξε το Πρόγραμμα", donate: "/donate", contact: "/contact", locale: "el-GR",
+    urgent: "ΕΠΕΙΓΟΝ", active: "Ενεργό",
+    support: "Στήριξε το Πρόγραμμα", donate: "/donate", contact: "/contact",
     ctaH: "Θες να συνεργαστούμε;", ctaP: "Είσαι οργανισμός, σχολείο ή επιχείρηση που θέλει να στηρίξει τη δράση μας; Επικοινώνησε μαζί μας!", ctaBtn: "Επικοινωνία",
   },
   en: {
     all: "All", badge: "Programs & Campaigns", h1: "Our Programs",
     sub: "Real programs, real results. See what we do every day and support any program that needs help.",
     empty: "No programs in this category.", since: "Since", results: "Results",
-    raised: "raised", of: "of", goal: "of goal", donors: "donors", urgent: "URGENT", active: "Active",
-    support: "Support this Program", donate: "/en/donate", contact: "/en/contact", locale: "en-GB",
+    urgent: "URGENT", active: "Active",
+    support: "Support this Program", donate: "/en/donate", contact: "/en/contact",
     ctaH: "Want to work with us?", ctaP: "Are you an organisation, school or business that wants to support our work? Get in touch!", ctaBtn: "Contact us",
   },
 };
@@ -70,7 +70,6 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
               {filtered.map((p) => {
                 const text = p[locale];
-                const pct = p.goal ? Math.min(Math.round(((p.raised ?? 0) / p.goal) * 100), 100) : 0;
                 return (
                   <div key={p.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-shadow flex flex-col">
                     <div className="h-52 relative">
@@ -97,23 +96,7 @@ export default function ProgramsView({ locale }: { locale: "el" | "en" }) {
                           ))}
                         </ul>
                       </div>
-                      {p.goal ? (
-                        <div className="mb-4 mt-auto">
-                          <div className="flex justify-between text-sm font-medium mb-1">
-                            <span className="text-green-700">€{(p.raised ?? 0).toLocaleString(t.locale)} {t.raised}</span>
-                            <span className="text-gray-400">{t.of} €{p.goal.toLocaleString(t.locale)}</span>
-                          </div>
-                          <div className="w-full bg-gray-100 rounded-full h-2.5">
-                            <div className="bg-gradient-to-r from-green-500 to-emerald-500 h-2.5 rounded-full" style={{ width: `${pct}%` }} />
-                          </div>
-                          <div className="flex justify-between items-center mt-1">
-                            <span className="text-xs text-green-600 font-medium">{pct}% {t.goal}</span>
-                            <span className="flex items-center gap-1 text-xs text-gray-400"><Target className="h-3 w-3" />{p.donors ?? 0} {t.donors}</span>
-                          </div>
-                        </div>
-                      ) : (
-                        <div className="mt-auto" />
-                      )}
+                      <div className="mt-auto" />
                       <Link href={p.campaignId ? `${t.donate}?campaign=${p.campaignId}` : t.donate}
                         className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2.5 rounded-full text-sm text-center flex items-center justify-center gap-2 transition-colors">
                         {t.support} <ArrowRight className="h-4 w-4" />

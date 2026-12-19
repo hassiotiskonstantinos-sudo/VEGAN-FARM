@@ -15,8 +15,6 @@ const campaigns = [
     id: 1,
     title: "Veterinary Fund for Strays",
     description: "Sterilizations, vaccinations, and emergency surgeries for stray animals in Zografou.",
-    goal: 8000,
-    raised: 5200,
     image: "/images/cat-orange-cone.jpg",
     category: "Veterinary",
     urgent: true,
@@ -25,8 +23,6 @@ const campaigns = [
     id: 2,
     title: "Community Vegan Farm",
     description: "Building a sustainable farm to educate children and produce fresh vegetables for the neighbourhood.",
-    goal: 15000,
-    raised: 9400,
     image: "/images/sheep-rescued.jpg",
     category: "Farm",
     urgent: false,
@@ -35,8 +31,6 @@ const campaigns = [
     id: 7,
     title: "Dog Shelter Infrastructure — URGENT",
     description: "We need €5,000 more to complete the construction of a dog shelter for animals awaiting adoption. We have already contributed €10,000!",
-    goal: 5000,
-    raised: 0,
     image: "/images/dog-happy.jpg",
     category: "Infrastructure",
     urgent: true,
@@ -174,7 +168,6 @@ export default function HomeEn() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {campaigns.map((campaign) => {
-              const pct = Math.round((campaign.raised / campaign.goal) * 100);
               return (
                 <div key={campaign.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-shadow flex flex-col">
                   <div className="h-48 relative">
@@ -191,16 +184,6 @@ export default function HomeEn() {
                     </span>
                     <h3 className="font-bold text-gray-900 text-lg mb-2">{campaign.title}</h3>
                     <p className="text-gray-500 text-sm mb-4 flex-1">{campaign.description}</p>
-                    <div className="mb-4">
-                      <div className="flex justify-between text-sm font-medium mb-1">
-                        <span className="text-green-700">€{campaign.raised.toLocaleString("en")} raised</span>
-                        <span className="text-gray-400">of €{campaign.goal.toLocaleString("en")}</span>
-                      </div>
-                      <div className="w-full bg-gray-100 rounded-full h-2">
-                        <div className="bg-gradient-to-r from-green-500 to-emerald-500 h-2 rounded-full" style={{ width: `${pct}%` }} />
-                      </div>
-                      <div className="text-right text-xs text-gray-400 mt-1">{pct}% of goal</div>
-                    </div>
                     <Link href={`/en/donate?campaign=${campaign.id}`} className="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2.5 rounded-full text-sm text-center block transition-colors">
                       Support This Program
                     </Link>
