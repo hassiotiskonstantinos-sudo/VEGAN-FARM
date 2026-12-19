@@ -1,15 +1,13 @@
-// Sends form submissions to Web3Forms, which forwards them to the NGO's inbox.
-// Set NEXT_PUBLIC_WEB3FORMS_KEY (the access key emailed to you by web3forms.com).
-const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+// Sends form submissions to FormSubmit.co, which forwards them to the NGO's inbox.
+// The first submission triggers an activation email to this address; click the link once.
+const ENDPOINT = "https://formsubmit.co/ajax/info.veganfarm@yahoo.com";
 
 export async function submitForm(data: Record<string, string>): Promise<void> {
-  if (!ACCESS_KEY) throw new Error("not-configured");
-  const { _subject, ...rest } = data;
-  const res = await fetch("https://api.web3forms.com/submit", {
+  const res = await fetch(ENDPOINT, {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify({ access_key: ACCESS_KEY, subject: _subject, from_name: "Αδεσποτάκια Ζωγράφου – Website", ...rest }),
+    body: JSON.stringify({ _template: "table", _captcha: "false", ...data }),
   });
   const json = await res.json().catch(() => null);
-  if (!res.ok || !json?.success) throw new Error("failed");
+  if (!res.ok || json?.success === "false" || json?.success === false) throw new Error("failed");
 }
