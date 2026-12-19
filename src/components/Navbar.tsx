@@ -18,39 +18,39 @@ export default function Navbar() {
   return (
     <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20 lg:h-24">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2">
-            <div className="bg-green-600 rounded-full p-1.5">
-              <PawPrint className="h-5 w-5 text-white" />
+          <Link href="/" className="flex items-center gap-3 sm:gap-4">
+            <div className="bg-green-600 rounded-full p-2.5 sm:p-3">
+              <PawPrint className="h-7 w-7 sm:h-9 sm:w-9 text-white" />
             </div>
             <div className="leading-tight">
-              <span className="font-bold text-sm sm:text-base text-green-800 block">Zografou Stray</span>
-              <span className="text-xs text-green-600 font-medium block -mt-0.5">Vegan Farm</span>
+              <span className="font-bold text-lg sm:text-2xl text-green-800 block">Zografou Stray</span>
+              <span className="text-sm sm:text-base text-green-600 font-medium block">Vegan Farm</span>
             </div>
-            <span className="text-xs font-medium text-green-600 hidden sm:block bg-green-50 px-2 py-0.5 rounded-full">ΜΚΟ</span>
+            <span className="text-sm font-semibold text-green-600 hidden sm:block bg-green-50 px-3 py-1 rounded-full">ΜΚΟ</span>
           </Link>
 
           {/* Desktop Links */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden md:flex items-center gap-5 lg:gap-8">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-gray-600 hover:text-green-700 font-medium text-sm transition-colors"
+                className="text-gray-700 hover:text-green-700 font-medium text-base lg:text-lg transition-colors"
               >
                 {link.label}
               </Link>
             ))}
             <Link
               href="/donate"
-              className="bg-green-600 hover:bg-green-700 text-white px-5 py-2 rounded-full text-sm font-semibold transition-colors"
+              className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-full text-base font-semibold transition-colors"
             >
               Βοήθησε Τώρα
             </Link>
             <Link
               href="/en"
-              className="text-xs font-semibold text-gray-400 hover:text-green-700 border border-gray-200 px-2 py-1 rounded-full transition-colors"
+              className="text-sm font-semibold text-gray-500 hover:text-green-700 border border-gray-300 px-3 py-1.5 rounded-full transition-colors"
             >
               🇬🇧 EN
             </Link>
@@ -68,13 +68,13 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-gray-100">
+          <div className="md:hidden py-5 border-t border-gray-100">
             <div className="flex flex-col gap-3">
               {links.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-gray-600 hover:text-green-700 font-medium px-2 py-1"
+                  className="text-gray-700 hover:text-green-700 font-medium text-lg px-2 py-1.5"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
