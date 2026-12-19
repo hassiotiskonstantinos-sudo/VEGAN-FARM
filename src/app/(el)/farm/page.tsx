@@ -1,11 +1,21 @@
 import type { Metadata } from "next";
-import FarmView from "@/components/FarmView";
+import FarmPage from "@/components/farm/FarmPage";
+import { farmCopy } from "@/data/farm-copy";
+
+const t = farmCopy.el;
 
 export const metadata: Metadata = {
-  title: "Vegan Farm",
-  description: "Φάρμα των Ζώων – Vegan Farm Αττικής: καταφύγιο για διασωθέντα ζώα της φάρμας.",
+  title: t.metaTitle,
+  description: t.metaDescription,
+  openGraph: {
+    title: t.metaTitle,
+    description: t.metaDescription,
+    locale: "el_GR",
+    type: "website",
+    images: [{ url: "/images/lamb-feeding.jpeg", width: 1280, height: 960, alt: t.ogAlt }],
+  },
 };
 
-export default function FarmPage() {
-  return <FarmView locale="el" />;
+export default function Page() {
+  return <FarmPage locale="el" />;
 }
