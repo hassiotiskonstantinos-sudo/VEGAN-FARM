@@ -13,6 +13,23 @@ export type Action = {
 // Newest first. The homepage carousel shows the first 5 entries — add new actions at the top.
 export const actions: Action[] = [
   {
+    id: "reveillon-2026",
+    image: "/images/action-reveillon-2026.jpg",
+    status: "upcoming",
+    el: {
+      title: "Ρεβεγιόν Ενίσχυσης της Vegan Farm",
+      desc: "A Celebration of Life – A Taste of Compassion. Vegan μενού από τους χορηγούς μας. Ελάτε να γιορτάσουμε και να στηρίξουμε τα ζώα της Vegan Farm.",
+      when: "Πέμπτη 31 Δεκεμβρίου · 2–8 μ.μ.",
+      where: "Πολυχώρος VegArtAct, Κακλαμάνου 10, Νέος Κόσμος",
+    },
+    en: {
+      title: "Vegan Farm Fundraising New Year's Eve Party",
+      desc: "A Celebration of Life – A Taste of Compassion. Vegan menu by our sponsors. Come celebrate with us and support the animals of Vegan Farm.",
+      when: "Thursday 31 December · 2–8 pm",
+      where: "VegArtAct venue, Kaklamanou 10, Neos Kosmos",
+    },
+  },
+  {
     id: "vegan-life-christmas-bazaar-2026",
     image: "/images/action-christmas-bazaar.png",
     status: "upcoming",
